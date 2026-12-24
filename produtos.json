@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T20:43:22-03:00",
+ "atualizado_em": "2026-12-24T14:34:27-03:00",
  "fonte": "https://www.arsenalsports.com",
  "estrutura": [
   {
@@ -107,8 +107,8 @@
    "cat": "Kits de conversão",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 57.0,
+   "disponivel": true,
    "img": "img/24660.webp",
    "arsenal": {
     "id": 24660,
@@ -129,8 +129,8 @@
    "cat": "Kits de conversão",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 37.0,
+   "disponivel": true,
    "img": "img/21529.webp",
    "arsenal": {
     "id": 21529,
@@ -1185,8 +1185,8 @@
    "cat": "Magazines e HPA",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 20.0,
+   "disponivel": true,
    "img": "img/22900.webp",
    "arsenal": {
     "id": 22900,
@@ -1207,8 +1207,8 @@
    "cat": "Magazines e HPA",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 85.0,
+   "disponivel": true,
    "img": "img/24661.webp",
    "arsenal": {
     "id": 24661,
@@ -1229,8 +1229,8 @@
    "cat": "Magazines e HPA",
    "sub": "AAP01",
    "specs": "Compatível: AAP01, série G (Glock)",
-   "usd": null,
-   "disponivel": false,
+   "usd": 37.0,
+   "disponivel": true,
    "img": "img/19362.webp",
    "arsenal": {
     "id": 19362,
@@ -1251,8 +1251,8 @@
    "cat": "Magazines e HPA",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 15.0,
+   "disponivel": true,
    "img": "img/23717.webp",
    "arsenal": {
     "id": 23717,
@@ -3341,8 +3341,8 @@
    "cat": "Gatilho, hammer e sear",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 45.0,
+   "disponivel": true,
    "img": "img/34531.webp",
    "arsenal": {
     "id": 34531,
@@ -3451,8 +3451,8 @@
    "cat": "Gatilho, hammer e sear",
    "sub": "AAP01",
    "specs": "Compatível: AAP01, série G (Glock)",
-   "usd": null,
-   "disponivel": false,
+   "usd": 22.0,
+   "disponivel": true,
    "img": "img/32431.webp",
    "arsenal": {
     "id": 32431,
@@ -4705,8 +4705,8 @@
    "cat": "Hop-up, válvulas e vedação",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 5.0,
+   "disponivel": true,
    "img": "img/17729.webp",
    "arsenal": {
     "id": 17729,
@@ -4727,8 +4727,8 @@
    "cat": "Hop-up, válvulas e vedação",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 5.0,
+   "disponivel": true,
    "img": "img/17727.webp",
    "arsenal": {
     "id": 17727,
@@ -4815,8 +4815,8 @@
    "cat": "Hop-up, válvulas e vedação",
    "sub": "AAP01",
    "specs": "Compatível: AAP01, AAP01C",
-   "usd": null,
-   "disponivel": false,
+   "usd": 65.0,
+   "disponivel": true,
    "img": "img/32443.webp",
    "arsenal": {
     "id": 32443,
@@ -9721,8 +9721,8 @@
    "cat": "Miras, trilhos e montagens",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 7.0,
+   "disponivel": true,
    "img": "img/22239.webp",
    "arsenal": {
     "id": 22239,
@@ -10007,8 +10007,8 @@
    "cat": "Outras peças",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 27.0,
+   "disponivel": true,
    "img": "img/36152.webp",
    "arsenal": {
     "id": 36152,
@@ -10029,8 +10029,8 @@
    "cat": "Outras peças",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 27.0,
+   "disponivel": true,
    "img": "img/36150.webp",
    "arsenal": {
     "id": 36150,
@@ -10051,8 +10051,8 @@
    "cat": "Outras peças",
    "sub": "AAP01",
    "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
+   "usd": 27.0,
+   "disponivel": true,
    "img": "img/36151.webp",
    "arsenal": {
     "id": 36151,
@@ -11305,8 +11305,8 @@
    "cat": "Pistola",
    "sub": "Gás (GBB)",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 38.0,
+   "disponivel": true,
    "img": "img/17624.webp",
    "arsenal": {
     "id": 17624,
@@ -15067,8 +15067,8 @@
    "cat": "Pistola",
    "sub": "Outros",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 139.0,
+   "disponivel": true,
    "img": "img/22161.webp",
    "arsenal": {
     "id": 22161,
@@ -15265,8 +15265,8 @@
    "cat": "Pistola",
    "sub": "Outros",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 28.0,
+   "disponivel": true,
    "img": "img/32451.webp",
    "arsenal": {
     "id": 32451,
@@ -15287,8 +15287,8 @@
    "cat": "Pistola",
    "sub": "Outros",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 30.0,
+   "disponivel": true,
    "img": "img/32452.webp",
    "arsenal": {
     "id": 32452,
@@ -15300,28 +15300,6 @@
     "img": "https://www.arsenalsports.com/img/32452/produtos/400/2da09a9325f0f5f910bc9edb7c9a5cc8.png"
    },
    "orig": "Magazine 29R Aluminum for Hi-Capa Series"
-  },
-  {
-   "sku": "419727",
-   "nome": "EMG Armorer Works Magazine 40 BBs Extended para 2011 Hi-Capa série prata",
-   "marca": "Taran Tactical",
-   "grupo": "Magazines",
-   "cat": "Pistola",
-   "sub": "Outros",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/24151.webp",
-   "arsenal": {
-    "id": 24151,
-    "url": "https://www.arsenalsports.com/produto/taran-tactical-emg-armorer-works-magazine-40r-extended-for-2011-hicapa-series-silver-24151.html",
-    "ref": "419727",
-    "nome": "TARAN TACTICAL EMG ARMORER WORKS MAGAZINE 40R EXTENDED FOR 2011 HI-CAPA SERIES SILVER",
-    "marca_arsenal": "TARAN TACTICAL",
-    "categoria": "MAGAZINES PARA PISTOLAS",
-    "img": "https://www.arsenalsports.com/img/24151/produtos/400/92a067c0f353b6e50f9074893cb8d787.jpg"
-   },
-   "orig": "EMG Armorer Works Magazine 40R Extended for 2011 Hi-Capa Series Silver"
   },
   {
    "sku": "500357",
@@ -15342,6 +15320,28 @@
     "marca_arsenal": "TARAN TACTICAL",
     "categoria": "MAGAZINES PARA PISTOLAS",
     "img": "https://www.arsenalsports.com/img/29379/produtos/400/87783e0cfc89dd9ab705f3dc98c1c733.jpg"
+   },
+   "orig": "EMG Armorer Works Magazine 40R Extended for 2011 Hi-Capa Series Silver"
+  },
+  {
+   "sku": "419727",
+   "nome": "EMG Armorer Works Magazine 40 BBs Extended para 2011 Hi-Capa série prata",
+   "marca": "Taran Tactical",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/24151.webp",
+   "arsenal": {
+    "id": 24151,
+    "url": "https://www.arsenalsports.com/produto/taran-tactical-emg-armorer-works-magazine-40r-extended-for-2011-hicapa-series-silver-24151.html",
+    "ref": "419727",
+    "nome": "TARAN TACTICAL EMG ARMORER WORKS MAGAZINE 40R EXTENDED FOR 2011 HI-CAPA SERIES SILVER",
+    "marca_arsenal": "TARAN TACTICAL",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/24151/produtos/400/92a067c0f353b6e50f9074893cb8d787.jpg"
    },
    "orig": "EMG Armorer Works Magazine 40R Extended for 2011 Hi-Capa Series Silver"
   },
@@ -18741,8 +18741,8 @@
    "cat": "Rifle",
    "sub": "GBBR",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 50.0,
+   "disponivel": true,
    "img": "img/30763.webp",
    "arsenal": {
     "id": 30763,
@@ -22855,8 +22855,8 @@
    "cat": "Rifle",
    "sub": "Mid-cap",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 26.0,
+   "disponivel": true,
    "img": "img/25551.webp",
    "arsenal": {
     "id": 25551,
@@ -22965,8 +22965,8 @@
    "cat": "Rifle",
    "sub": "Mid-cap",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/17618.webp",
    "arsenal": {
     "id": 17618,
@@ -22987,8 +22987,8 @@
    "cat": "Rifle",
    "sub": "Mid-cap",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/11854.webp",
    "arsenal": {
     "id": 11854,
@@ -23376,28 +23376,6 @@
    "orig": "Magazine 130R Mid-Cap Polimer for Lck Series Plum Orange"
   },
   {
-   "sku": "402576",
-   "nome": "Magazine 130 BBs Mid-Cap Polimer para série Lck preto",
-   "marca": "LCT",
-   "grupo": "Magazines",
-   "cat": "Rifle",
-   "sub": "Mid-cap",
-   "specs": "",
-   "usd": 19.0,
-   "disponivel": true,
-   "img": "img/16570.webp",
-   "arsenal": {
-    "id": 16570,
-    "url": "https://www.arsenalsports.com/produto/lct-magazine-130r-midcap-polimer-for-lck-series-black-16570.html",
-    "ref": "402576",
-    "nome": "LCT MAGAZINE 130R MID-CAP POLIMER FOR LCK SERIES BLACK",
-    "marca_arsenal": "LCT",
-    "categoria": "MAGAZINES PARA RIFLES",
-    "img": "https://www.arsenalsports.com/img/16570/produtos/400/2bc1c628efcc5550b09bfb7a4d0d613f.jpg"
-   },
-   "orig": "Magazine 130R Mid-Cap Polimer for Lck Series Black"
-  },
-  {
    "sku": "87841",
    "nome": "Magazine 130 BBs Mid-Cap Polimer para série Lck preto",
    "marca": "LCT",
@@ -23416,6 +23394,28 @@
     "marca_arsenal": "LCT",
     "categoria": "MAGAZINES PARA RIFLES",
     "img": "https://www.arsenalsports.com/img/22934/produtos/400/ca2de3d25cd0ee3b5f0e871872c388e4.jpg"
+   },
+   "orig": "Magazine 130R Mid-Cap Polimer for Lck Series Black"
+  },
+  {
+   "sku": "402576",
+   "nome": "Magazine 130 BBs Mid-Cap Polimer para série Lck preto",
+   "marca": "LCT",
+   "grupo": "Magazines",
+   "cat": "Rifle",
+   "sub": "Mid-cap",
+   "specs": "",
+   "usd": 19.0,
+   "disponivel": true,
+   "img": "img/16570.webp",
+   "arsenal": {
+    "id": 16570,
+    "url": "https://www.arsenalsports.com/produto/lct-magazine-130r-midcap-polimer-for-lck-series-black-16570.html",
+    "ref": "402576",
+    "nome": "LCT MAGAZINE 130R MID-CAP POLIMER FOR LCK SERIES BLACK",
+    "marca_arsenal": "LCT",
+    "categoria": "MAGAZINES PARA RIFLES",
+    "img": "https://www.arsenalsports.com/img/16570/produtos/400/2bc1c628efcc5550b09bfb7a4d0d613f.jpg"
    },
    "orig": "Magazine 130R Mid-Cap Polimer for Lck Series Black"
   },
@@ -25363,8 +25363,8 @@
    "cat": "Rifle",
    "sub": "Outros",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 25.0,
+   "disponivel": true,
    "img": "img/23822.webp",
    "arsenal": {
     "id": 23822,
@@ -25385,8 +25385,8 @@
    "cat": "Rifle",
    "sub": "Outros",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 24.0,
+   "disponivel": true,
    "img": "img/23821.webp",
    "arsenal": {
     "id": 23821,
@@ -25473,8 +25473,8 @@
    "cat": "Rifle",
    "sub": "Outros",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 28.0,
+   "disponivel": true,
    "img": "img/28471.webp",
    "arsenal": {
     "id": 28471,
@@ -25561,8 +25561,8 @@
    "cat": "Rifle",
    "sub": "Outros",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 19.0,
+   "disponivel": true,
    "img": "img/13219.webp",
    "arsenal": {
     "id": 13219,
@@ -27805,8 +27805,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 12.0,
+   "disponivel": true,
    "img": "img/17708.webp",
    "arsenal": {
     "id": 17708,
@@ -27827,8 +27827,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 10.0,
+   "disponivel": true,
    "img": "img/11909.webp",
    "arsenal": {
     "id": 11909,
@@ -28597,8 +28597,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 22.0,
+   "disponivel": true,
    "img": "img/22242.webp",
    "arsenal": {
     "id": 22242,
@@ -28663,8 +28663,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 22.0,
+   "disponivel": true,
    "img": "img/22241.webp",
    "arsenal": {
     "id": 22241,
@@ -28685,8 +28685,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 10.0,
+   "disponivel": true,
    "img": "img/17207.webp",
    "arsenal": {
     "id": 17207,
@@ -28707,8 +28707,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 10.0,
+   "disponivel": true,
    "img": "img/17208.webp",
    "arsenal": {
     "id": 17208,
@@ -28751,8 +28751,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 10.0,
+   "disponivel": true,
    "img": "img/17206.webp",
    "arsenal": {
     "id": 17206,
@@ -28773,8 +28773,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 22.0,
+   "disponivel": true,
    "img": "img/13053.webp",
    "arsenal": {
     "id": 13053,
@@ -28839,8 +28839,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 22.0,
+   "disponivel": true,
    "img": "img/13052.webp",
    "arsenal": {
     "id": 13052,
@@ -28883,8 +28883,8 @@
    "cat": "Sniper",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 15.0,
+   "disponivel": true,
    "img": "img/19755.webp",
    "arsenal": {
     "id": 19755,
@@ -31032,28 +31032,6 @@
    "orig": "Magazine Extension Plate for Hi-Capa Violet"
   },
   {
-   "sku": "493116",
-   "nome": "Magazine Extension Plate para Hi-Capa vermelho",
-   "marca": "CTM-TAC",
-   "grupo": "Magazines",
-   "cat": "Peças de magazine",
-   "sub": "",
-   "specs": "",
-   "usd": 35.0,
-   "disponivel": true,
-   "img": "img/29449.webp",
-   "arsenal": {
-    "id": 29449,
-    "url": "https://www.arsenalsports.com/produto/ctmtac-magazine-extension-plate-for-hicapa-red-29449.html",
-    "ref": "493116",
-    "nome": "CTM-TAC MAGAZINE EXTENSION PLATE FOR HI-CAPA RED",
-    "marca_arsenal": "CTM-TAC",
-    "categoria": "PECAS E ACESSORIOS PARA MAGAZINES",
-    "img": "https://www.arsenalsports.com/img/29449/produtos/400/0a96cd7ab71f775fdbb999eb86295a1f.jpg"
-   },
-   "orig": "Magazine Extension Plate for Hi-Capa Red"
-  },
-  {
    "sku": "493123",
    "nome": "Magazine Extension Plate para Hi-Capa vermelho",
    "marca": "CTM-TAC",
@@ -31076,6 +31054,28 @@
    "orig": "Magazine Extension Plate for Hi-Capa Red"
   },
   {
+   "sku": "493116",
+   "nome": "Magazine Extension Plate para Hi-Capa vermelho",
+   "marca": "CTM-TAC",
+   "grupo": "Magazines",
+   "cat": "Peças de magazine",
+   "sub": "",
+   "specs": "",
+   "usd": 35.0,
+   "disponivel": true,
+   "img": "img/29449.webp",
+   "arsenal": {
+    "id": 29449,
+    "url": "https://www.arsenalsports.com/produto/ctmtac-magazine-extension-plate-for-hicapa-red-29449.html",
+    "ref": "493116",
+    "nome": "CTM-TAC MAGAZINE EXTENSION PLATE FOR HI-CAPA RED",
+    "marca_arsenal": "CTM-TAC",
+    "categoria": "PECAS E ACESSORIOS PARA MAGAZINES",
+    "img": "https://www.arsenalsports.com/img/29449/produtos/400/0a96cd7ab71f775fdbb999eb86295a1f.jpg"
+   },
+   "orig": "Magazine Extension Plate for Hi-Capa Red"
+  },
+  {
    "sku": "101844",
    "nome": "Borracha Gasket para Magazine GBBR",
    "marca": "Classic Army",
@@ -31083,8 +31083,8 @@
    "cat": "Peças de magazine",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 4.0,
+   "disponivel": true,
    "img": "img/35888.webp",
    "arsenal": {
     "id": 35888,
@@ -33547,8 +33547,8 @@
    "cat": "Peças de magazine",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 5.0,
+   "disponivel": true,
    "img": "img/15198.webp",
    "arsenal": {
     "id": 15198,
@@ -34603,8 +34603,8 @@
    "cat": "0.20g",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 7.0,
+   "disponivel": true,
    "img": "img/24233.webp",
    "arsenal": {
     "id": 24233,
@@ -34867,8 +34867,8 @@
    "cat": "0.23g e 0.25g",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 8.0,
+   "disponivel": true,
    "img": "img/13971.webp",
    "arsenal": {
     "id": 13971,
@@ -35021,8 +35021,8 @@
    "cat": "0.23g e 0.25g",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/24240.webp",
    "arsenal": {
     "id": 24240,
@@ -35065,8 +35065,8 @@
    "cat": "0.23g e 0.25g",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 8.0,
+   "disponivel": true,
    "img": "img/24234.webp",
    "arsenal": {
     "id": 24234,
@@ -35329,8 +35329,8 @@
    "cat": "0.28g e 0.30g",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 9.0,
+   "disponivel": true,
    "img": "img/13972.webp",
    "arsenal": {
     "id": 13972,
@@ -35351,8 +35351,8 @@
    "cat": "0.28g e 0.30g",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 12.0,
+   "disponivel": true,
    "img": "img/13973.webp",
    "arsenal": {
     "id": 13973,
@@ -35549,8 +35549,8 @@
    "cat": "0.28g e 0.30g",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 9.0,
+   "disponivel": true,
    "img": "img/24235.webp",
    "arsenal": {
     "id": 24235,
@@ -35813,8 +35813,8 @@
    "cat": "0.32g a 0.36g",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 20.0,
+   "disponivel": true,
    "img": "img/24236.webp",
    "arsenal": {
     "id": 24236,
@@ -36187,8 +36187,8 @@
    "cat": "0.38g ou mais",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 23.0,
+   "disponivel": true,
    "img": "img/24237.webp",
    "arsenal": {
     "id": 24237,
@@ -36209,8 +36209,8 @@
    "cat": "0.38g ou mais",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 26.0,
+   "disponivel": true,
    "img": "img/24238.webp",
    "arsenal": {
     "id": 24238,
@@ -36231,8 +36231,8 @@
    "cat": "0.38g ou mais",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 28.0,
+   "disponivel": true,
    "img": "img/24239.webp",
    "arsenal": {
     "id": 24239,
@@ -36429,8 +36429,8 @@
    "cat": "Speed loader",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 398.0,
+   "disponivel": true,
    "img": "img/34575.webp",
    "arsenal": {
     "id": 34575,
@@ -37896,28 +37896,6 @@
    "orig": "Bateria LIPO 1500mAh 7.4v 20C PEQ TYPE with Tamiya Female Plug"
   },
   {
-   "sku": "539586",
-   "nome": "Bateria LIPO 1500mAh 7.4v 40C Stick TYPE com Deans",
-   "marca": "Gama Power",
-   "grupo": "Baterias",
-   "cat": "LiPo",
-   "sub": "7.4V",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/34827.webp",
-   "arsenal": {
-    "id": 34827,
-    "url": "https://www.arsenalsports.com/produto/gama-power-bateria-lipo-1500mah-74v-40c-stick-type-with-deans-34827.html",
-    "ref": "539586",
-    "nome": "GAMA POWER BATERIA LIPO 1500mAh 7.4v 40C STICK TYPE WITH DEANS",
-    "marca_arsenal": "GAMA POWER",
-    "categoria": "Li-Po BATTERIES",
-    "img": "https://www.arsenalsports.com/img/34827/produtos/400/93027c7db634d7c88c768c483c46f5ae.jpg"
-   },
-   "orig": "Bateria LIPO 1500mAh 7.4v 40C Stick TYPE with Deans"
-  },
-  {
    "sku": "539579",
    "nome": "Bateria LIPO 1500mAh 7.4v 40C Stick TYPE com Deans",
    "marca": "Gama Power",
@@ -37936,6 +37914,28 @@
     "marca_arsenal": "GAMA POWER",
     "categoria": "Li-Po BATTERIES",
     "img": "https://www.arsenalsports.com/img/34825/produtos/400/802aa35b8584f111216aab694afbfcde.jpg"
+   },
+   "orig": "Bateria LIPO 1500mAh 7.4v 40C Stick TYPE with Deans"
+  },
+  {
+   "sku": "539586",
+   "nome": "Bateria LIPO 1500mAh 7.4v 40C Stick TYPE com Deans",
+   "marca": "Gama Power",
+   "grupo": "Baterias",
+   "cat": "LiPo",
+   "sub": "7.4V",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/34827.webp",
+   "arsenal": {
+    "id": 34827,
+    "url": "https://www.arsenalsports.com/produto/gama-power-bateria-lipo-1500mah-74v-40c-stick-type-with-deans-34827.html",
+    "ref": "539586",
+    "nome": "GAMA POWER BATERIA LIPO 1500mAh 7.4v 40C STICK TYPE WITH DEANS",
+    "marca_arsenal": "GAMA POWER",
+    "categoria": "Li-Po BATTERIES",
+    "img": "https://www.arsenalsports.com/img/34827/produtos/400/93027c7db634d7c88c768c483c46f5ae.jpg"
    },
    "orig": "Bateria LIPO 1500mAh 7.4v 40C Stick TYPE with Deans"
   },
@@ -39876,6 +39876,28 @@
    "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
   },
   {
+   "sku": "422659",
+   "nome": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P",
+   "marca": "Gens Ace",
+   "grupo": "Baterias",
+   "cat": "LiPo",
+   "sub": "11.1V",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/21172.webp",
+   "arsenal": {
+    "id": 21172,
+    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-25c--111v--1200--3s1p-21172.html",
+    "ref": "422659",
+    "nome": "GENS ACE BATERIA LIPO 25C / 11.1V / 1200 / 3S1P",
+    "marca_arsenal": "GENS ACE",
+    "categoria": "Li-Po BATTERIES",
+    "img": "https://www.arsenalsports.com/img/21172/produtos/400/161a152eca794f339379e052a7e55117.jpg"
+   },
+   "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
+  },
+  {
    "sku": "389334",
    "nome": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P",
    "marca": "Gens Ace",
@@ -39916,28 +39938,6 @@
     "marca_arsenal": "GENS ACE",
     "categoria": "Li-Po BATTERIES",
     "img": "https://www.arsenalsports.com/img/15717/produtos/400/6ae1adbae86ad6bb48aa95bc124b6bc6.jpg"
-   },
-   "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
-  },
-  {
-   "sku": "422659",
-   "nome": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P",
-   "marca": "Gens Ace",
-   "grupo": "Baterias",
-   "cat": "LiPo",
-   "sub": "11.1V",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/21172.webp",
-   "arsenal": {
-    "id": 21172,
-    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-25c--111v--1200--3s1p-21172.html",
-    "ref": "422659",
-    "nome": "GENS ACE BATERIA LIPO 25C / 11.1V / 1200 / 3S1P",
-    "marca_arsenal": "GENS ACE",
-    "categoria": "Li-Po BATTERIES",
-    "img": "https://www.arsenalsports.com/img/21172/produtos/400/161a152eca794f339379e052a7e55117.jpg"
    },
    "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
   },
@@ -42963,8 +42963,8 @@
    "cat": "AEG",
    "sub": "6.01mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 39.0,
+   "disponivel": true,
    "img": "img/30643.webp",
    "arsenal": {
     "id": 30643,
@@ -42985,8 +42985,8 @@
    "cat": "AEG",
    "sub": "6.01mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 39.0,
+   "disponivel": true,
    "img": "img/30642.webp",
    "arsenal": {
     "id": 30642,
@@ -43007,8 +43007,8 @@
    "cat": "AEG",
    "sub": "6.01mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 39.0,
+   "disponivel": true,
    "img": "img/30644.webp",
    "arsenal": {
     "id": 30644,
@@ -43029,8 +43029,8 @@
    "cat": "AEG",
    "sub": "6.01mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 44.0,
+   "disponivel": true,
    "img": "img/30645.webp",
    "arsenal": {
     "id": 30645,
@@ -43865,8 +43865,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30631.webp",
    "arsenal": {
     "id": 30631,
@@ -43887,8 +43887,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30632.webp",
    "arsenal": {
     "id": 30632,
@@ -43909,8 +43909,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30633.webp",
    "arsenal": {
     "id": 30633,
@@ -43931,8 +43931,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30634.webp",
    "arsenal": {
     "id": 30634,
@@ -43953,8 +43953,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30635.webp",
    "arsenal": {
     "id": 30635,
@@ -43975,8 +43975,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30636.webp",
    "arsenal": {
     "id": 30636,
@@ -43997,8 +43997,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30637.webp",
    "arsenal": {
     "id": 30637,
@@ -44019,8 +44019,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30638.webp",
    "arsenal": {
     "id": 30638,
@@ -44041,8 +44041,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30639.webp",
    "arsenal": {
     "id": 30639,
@@ -44063,8 +44063,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 39.0,
+   "disponivel": true,
    "img": "img/30640.webp",
    "arsenal": {
     "id": 30640,
@@ -44085,8 +44085,8 @@
    "cat": "AEG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 39.0,
+   "disponivel": true,
    "img": "img/30641.webp",
    "arsenal": {
     "id": 30641,
@@ -47737,8 +47737,8 @@
    "cat": "Pistola e SMG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30629.webp",
    "arsenal": {
     "id": 30629,
@@ -47759,8 +47759,8 @@
    "cat": "Pistola e SMG",
    "sub": "6.02mm a 6.03mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 35.0,
+   "disponivel": true,
    "img": "img/30630.webp",
    "arsenal": {
     "id": 30630,
@@ -50157,8 +50157,8 @@
    "cat": "Sniper",
    "sub": "6.04mm a 6.05mm",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 25.0,
+   "disponivel": true,
    "img": "img/22238.webp",
    "arsenal": {
     "id": 22238,
@@ -52944,6 +52944,28 @@
    "orig": "Gearbox Complete Rear Wire Set for M4 Series"
   },
   {
+   "sku": "485609",
+   "nome": "Gearbox completa QD VER. 2 com ETU e Hi-Torque Motor para M4",
+   "marca": "Cyma",
+   "grupo": "Peças internas",
+   "cat": "Gearbox",
+   "sub": "Gearbox completa",
+   "specs": "",
+   "usd": 78.0,
+   "disponivel": true,
+   "img": "img/29965.webp",
+   "arsenal": {
+    "id": 29965,
+    "url": "https://www.arsenalsports.com/produto/cyma-gearbox-complete-qd-ver-2-with-etu-and-hitorque-motor-for-m4-29965.html",
+    "ref": "485609",
+    "nome": "CYMA GEARBOX COMPLETE QD VER. 2 WITH ETU AND HI-TORQUE MOTOR FOR M4",
+    "marca_arsenal": "CYMA",
+    "categoria": "GEARBOX",
+    "img": "https://www.arsenalsports.com/img/29965/produtos/400/366a1e3473e7b07bfa0eb39e1bf00020.jpg"
+   },
+   "orig": "Gearbox Complete QD VER. 2 with ETU and Hi-Torque Motor for M4"
+  },
+  {
    "sku": "485722",
    "nome": "Gearbox completa QD VER. 2 com ETU e Hi-Torque Motor para M4",
    "marca": "Cyma",
@@ -52984,28 +53006,6 @@
     "marca_arsenal": "CYMA",
     "categoria": "GEARBOX",
     "img": "https://www.arsenalsports.com/img/29968/produtos/400/8e16fa1ab8d79320e416b5fce07d9278.jpg"
-   },
-   "orig": "Gearbox Complete QD VER. 2 with ETU and Hi-Torque Motor for M4"
-  },
-  {
-   "sku": "485609",
-   "nome": "Gearbox completa QD VER. 2 com ETU e Hi-Torque Motor para M4",
-   "marca": "Cyma",
-   "grupo": "Peças internas",
-   "cat": "Gearbox",
-   "sub": "Gearbox completa",
-   "specs": "",
-   "usd": 78.0,
-   "disponivel": true,
-   "img": "img/29965.webp",
-   "arsenal": {
-    "id": 29965,
-    "url": "https://www.arsenalsports.com/produto/cyma-gearbox-complete-qd-ver-2-with-etu-and-hitorque-motor-for-m4-29965.html",
-    "ref": "485609",
-    "nome": "CYMA GEARBOX COMPLETE QD VER. 2 WITH ETU AND HI-TORQUE MOTOR FOR M4",
-    "marca_arsenal": "CYMA",
-    "categoria": "GEARBOX",
-    "img": "https://www.arsenalsports.com/img/29965/produtos/400/366a1e3473e7b07bfa0eb39e1bf00020.jpg"
    },
    "orig": "Gearbox Complete QD VER. 2 with ETU and Hi-Torque Motor for M4"
   },
@@ -54711,8 +54711,8 @@
    "cat": "Gearbox",
    "sub": "Carcaça",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 27.0,
+   "disponivel": true,
    "img": "img/20965.webp",
    "arsenal": {
     "id": 20965,
@@ -54777,8 +54777,8 @@
    "cat": "Gearbox",
    "sub": "Carcaça",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 27.0,
+   "disponivel": true,
    "img": "img/25557.webp",
    "arsenal": {
     "id": 25557,
@@ -59969,8 +59969,8 @@
    "cat": "Pistão e cabeça",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 11.0,
+   "disponivel": true,
    "img": "img/20940.webp",
    "arsenal": {
     "id": 20940,
@@ -61062,28 +61062,6 @@
    "orig": "Piston 14 Teeth Blue"
   },
   {
-   "sku": "336772",
-   "nome": "Pistão 14TEETH",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Pistão e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/12560.webp",
-   "arsenal": {
-    "id": 12560,
-    "url": "https://www.arsenalsports.com/produto/shs-piston-14teeth-12560.html",
-    "ref": "336772",
-    "nome": "SHS PISTON 14TEETH",
-    "marca_arsenal": "SHS",
-    "categoria": "PISTONS",
-    "img": "https://www.arsenalsports.com/img/12560/produtos/400/d5e6bae104579e8f3a69d93b8acd1366.jpg"
-   },
-   "orig": "Piston 14TEETH"
-  },
-  {
    "sku": "370707",
    "nome": "Pistão 14TEETH",
    "marca": "SHS",
@@ -61102,6 +61080,28 @@
     "marca_arsenal": "SHS",
     "categoria": "PISTONS",
     "img": "https://www.arsenalsports.com/img/14832/produtos/400/2ced029ccb3a829705f6689c6a4b6ea7.jpg"
+   },
+   "orig": "Piston 14TEETH"
+  },
+  {
+   "sku": "336772",
+   "nome": "Pistão 14TEETH",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Pistão e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/12560.webp",
+   "arsenal": {
+    "id": 12560,
+    "url": "https://www.arsenalsports.com/produto/shs-piston-14teeth-12560.html",
+    "ref": "336772",
+    "nome": "SHS PISTON 14TEETH",
+    "marca_arsenal": "SHS",
+    "categoria": "PISTONS",
+    "img": "https://www.arsenalsports.com/img/12560/produtos/400/d5e6bae104579e8f3a69d93b8acd1366.jpg"
    },
    "orig": "Piston 14TEETH"
   },
@@ -62008,28 +62008,6 @@
    "orig": "Cylinder Set for M870"
   },
   {
-   "sku": "547673",
-   "nome": "Cilindro Set para SR25",
-   "marca": "A&K",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 20.0,
-   "disponivel": true,
-   "img": "img/32307.webp",
-   "arsenal": {
-    "id": 32307,
-    "url": "https://www.arsenalsports.com/produto/ak-cylinder-set-for-sr25-32307.html",
-    "ref": "547673",
-    "nome": "A&K CYLINDER SET FOR SR25",
-    "marca_arsenal": "A&K",
-    "categoria": "CYLINDERS",
-    "img": "https://www.arsenalsports.com/img/32307/produtos/400/4f962c9585a08784e2bc3c28c7f14909.jpg"
-   },
-   "orig": "Cylinder Set for SR25"
-  },
-  {
    "sku": "547772",
    "nome": "Cilindro Set para SR25",
    "marca": "A&K",
@@ -62048,6 +62026,28 @@
     "marca_arsenal": "A&K",
     "categoria": "CYLINDERS",
     "img": "https://www.arsenalsports.com/img/32308/produtos/400/cc6ebb32a277bafa423f903bb2fefdc5.jpg"
+   },
+   "orig": "Cylinder Set for SR25"
+  },
+  {
+   "sku": "547673",
+   "nome": "Cilindro Set para SR25",
+   "marca": "A&K",
+   "grupo": "Peças internas",
+   "cat": "Cilindro e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 20.0,
+   "disponivel": true,
+   "img": "img/32307.webp",
+   "arsenal": {
+    "id": 32307,
+    "url": "https://www.arsenalsports.com/produto/ak-cylinder-set-for-sr25-32307.html",
+    "ref": "547673",
+    "nome": "A&K CYLINDER SET FOR SR25",
+    "marca_arsenal": "A&K",
+    "categoria": "CYLINDERS",
+    "img": "https://www.arsenalsports.com/img/32307/produtos/400/4f962c9585a08784e2bc3c28c7f14909.jpg"
    },
    "orig": "Cylinder Set for SR25"
   },
@@ -62235,8 +62235,8 @@
    "cat": "Cilindro e cabeça",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 17.0,
+   "disponivel": true,
    "img": "img/12008.webp",
    "arsenal": {
     "id": 12008,
@@ -63423,8 +63423,8 @@
    "cat": "Cilindro e cabeça",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 59.0,
+   "disponivel": true,
    "img": "img/30646.webp",
    "arsenal": {
     "id": 30646,
@@ -63445,8 +63445,8 @@
    "cat": "Cilindro e cabeça",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 59.0,
+   "disponivel": true,
    "img": "img/30647.webp",
    "arsenal": {
     "id": 30647,
@@ -63467,8 +63467,8 @@
    "cat": "Cilindro e cabeça",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 420.0,
+   "disponivel": true,
    "img": "img/30648.webp",
    "arsenal": {
     "id": 30648,
@@ -63944,28 +63944,6 @@
    "orig": "Bore Up Cylinder Set Variant for MP5K"
   },
   {
-   "sku": "26796",
-   "nome": "Bore Up Cilindro Set para AUG",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 24.0,
-   "disponivel": true,
-   "img": "img/27884.webp",
-   "arsenal": {
-    "id": 27884,
-    "url": "https://www.arsenalsports.com/produto/shs-bore-up-cylinder-set-for-aug-27884.html",
-    "ref": "26796",
-    "nome": "SHS BORE UP CYLINDER SET FOR AUG",
-    "marca_arsenal": "SHS",
-    "categoria": "CYLINDERS",
-    "img": "https://www.arsenalsports.com/img/27884/produtos/400/cc5ae0dba50a064ebf32c81af24b50eb.jpg"
-   },
-   "orig": "Bore Up Cylinder Set for AUG"
-  },
-  {
    "sku": "333627",
    "nome": "Bore Up Cilindro Set para AUG",
    "marca": "SHS",
@@ -64076,28 +64054,6 @@
    "orig": "Bore Up Cylinder for MP5K"
   },
   {
-   "sku": "4930",
-   "nome": "Cabeça de cilindro AK série",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 6.0,
-   "disponivel": true,
-   "img": "img/17838.webp",
-   "arsenal": {
-    "id": 17838,
-    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-ak-series-17838.html",
-    "ref": "4930",
-    "nome": "SHS CYLINDER HEAD AK SERIES",
-    "marca_arsenal": "SHS",
-    "categoria": "CYLINDER HEADS",
-    "img": "https://www.arsenalsports.com/img/17838/produtos/400/c0b503f075a5ee87ec042e0292c8793a.jpg"
-   },
-   "orig": "Cylinder Head AK Series"
-  },
-  {
    "sku": "55291",
    "nome": "Cabeça de cilindro AK série",
    "marca": "SHS",
@@ -64116,6 +64072,28 @@
     "marca_arsenal": "SHS",
     "categoria": "CYLINDER HEADS",
     "img": "https://www.arsenalsports.com/img/17835/produtos/400/ca68f583fc17d477a0b46e6e3e230c84.jpg"
+   },
+   "orig": "Cylinder Head AK Series"
+  },
+  {
+   "sku": "4930",
+   "nome": "Cabeça de cilindro AK série",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Cilindro e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 6.0,
+   "disponivel": true,
+   "img": "img/17838.webp",
+   "arsenal": {
+    "id": 17838,
+    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-ak-series-17838.html",
+    "ref": "4930",
+    "nome": "SHS CYLINDER HEAD AK SERIES",
+    "marca_arsenal": "SHS",
+    "categoria": "CYLINDER HEADS",
+    "img": "https://www.arsenalsports.com/img/17838/produtos/400/c0b503f075a5ee87ec042e0292c8793a.jpg"
    },
    "orig": "Cylinder Head AK Series"
   },
@@ -65997,8 +65975,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 6.0,
+   "disponivel": true,
    "img": "img/17723.webp",
    "arsenal": {
     "id": 17723,
@@ -66019,8 +65997,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 6.0,
+   "disponivel": true,
    "img": "img/11951.webp",
    "arsenal": {
     "id": 11951,
@@ -66041,8 +66019,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 7.0,
+   "disponivel": true,
    "img": "img/30813.webp",
    "arsenal": {
     "id": 30813,
@@ -66151,8 +66129,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 9.0,
+   "disponivel": true,
    "img": "img/19224.webp",
    "arsenal": {
     "id": 19224,
@@ -66173,8 +66151,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 9.0,
+   "disponivel": true,
    "img": "img/6003.webp",
    "arsenal": {
     "id": 6003,
@@ -66239,8 +66217,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 11.0,
+   "disponivel": true,
    "img": "img/435.webp",
    "arsenal": {
     "id": 435,
@@ -66261,8 +66239,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 11.0,
+   "disponivel": true,
    "img": "img/7026.webp",
    "arsenal": {
     "id": 7026,
@@ -66503,8 +66481,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/30711.webp",
    "arsenal": {
     "id": 30711,
@@ -66525,8 +66503,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/30712.webp",
    "arsenal": {
     "id": 30712,
@@ -66547,8 +66525,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/30713.webp",
    "arsenal": {
     "id": 30713,
@@ -66569,8 +66547,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/30714.webp",
    "arsenal": {
     "id": 30714,
@@ -66591,8 +66569,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/30715.webp",
    "arsenal": {
     "id": 30715,
@@ -66613,8 +66591,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/30716.webp",
    "arsenal": {
     "id": 30716,
@@ -67449,8 +67427,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 11.0,
+   "disponivel": true,
    "img": "img/26212.webp",
    "arsenal": {
     "id": 26212,
@@ -67471,8 +67449,8 @@
    "cat": "Molas e guias",
    "sub": "Molas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 11.0,
+   "disponivel": true,
    "img": "img/24084.webp",
    "arsenal": {
     "id": 24084,
@@ -67647,8 +67625,8 @@
    "cat": "Hop-up",
    "sub": "Borrachas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/32060.webp",
    "arsenal": {
     "id": 32060,
@@ -67867,8 +67845,8 @@
    "cat": "Hop-up",
    "sub": "Borrachas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 40.0,
+   "disponivel": true,
    "img": "img/30710.webp",
    "arsenal": {
     "id": 30710,
@@ -69143,8 +69121,8 @@
    "cat": "Hop-up",
    "sub": "Borrachas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 4.4,
+   "disponivel": true,
    "img": "img/24114.webp",
    "arsenal": {
     "id": 24114,
@@ -69165,8 +69143,8 @@
    "cat": "Hop-up",
    "sub": "Borrachas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/24115.webp",
    "arsenal": {
     "id": 24115,
@@ -69231,8 +69209,8 @@
    "cat": "Hop-up",
    "sub": "Borrachas",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/26173.webp",
    "arsenal": {
     "id": 26173,
@@ -70331,8 +70309,8 @@
    "cat": "Hop-up",
    "sub": "Câmaras",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 80.0,
+   "disponivel": true,
    "img": "img/30657.webp",
    "arsenal": {
     "id": 30657,
@@ -72047,8 +72025,8 @@
    "cat": "Hop-up",
    "sub": "Outros",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 39.0,
+   "disponivel": true,
    "img": "img/21939.webp",
    "arsenal": {
     "id": 21939,
@@ -72091,8 +72069,8 @@
    "cat": "Hop-up",
    "sub": "Outros",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 13.0,
+   "disponivel": true,
    "img": "img/24101.webp",
    "arsenal": {
     "id": 24101,
@@ -72619,8 +72597,8 @@
    "cat": "Nozzles e tappet",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 7.0,
+   "disponivel": true,
    "img": "img/16404.webp",
    "arsenal": {
     "id": 16404,
@@ -76799,8 +76777,8 @@
    "cat": "Motores",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 45.0,
+   "disponivel": true,
    "img": "img/24103.webp",
    "arsenal": {
     "id": 24103,
@@ -78603,8 +78581,8 @@
    "cat": "Mosfets e fiação",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 8.0,
+   "disponivel": true,
    "img": "img/13744.webp",
    "arsenal": {
     "id": 13744,
@@ -78625,8 +78603,8 @@
    "cat": "Mosfets e fiação",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 25.0,
+   "disponivel": true,
    "img": "img/21265.webp",
    "arsenal": {
     "id": 21265,
@@ -83597,8 +83575,8 @@
    "cat": "Mosfets e fiação",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 8.0,
+   "disponivel": true,
    "img": "img/29163.webp",
    "arsenal": {
     "id": 29163,
@@ -85709,8 +85687,8 @@
    "cat": "Buchas, rolamentos e shims",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 20.0,
+   "disponivel": true,
    "img": "img/20941.webp",
    "arsenal": {
     "id": 20941,
@@ -85731,8 +85709,8 @@
    "cat": "Buchas, rolamentos e shims",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 19.0,
+   "disponivel": true,
    "img": "img/20945.webp",
    "arsenal": {
     "id": 20945,
@@ -86648,6 +86626,28 @@
    "orig": "Bore-Up Cylinder Set for P90"
   },
   {
+   "sku": "26796",
+   "nome": "Bore Up Cilindro Set para AUG",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Kits de upgrade",
+   "sub": "",
+   "specs": "",
+   "usd": 24.0,
+   "disponivel": true,
+   "img": "img/27884.webp",
+   "arsenal": {
+    "id": 27884,
+    "url": "https://www.arsenalsports.com/produto/shs-bore-up-cylinder-set-for-aug-27884.html",
+    "ref": "26796",
+    "nome": "SHS BORE UP CYLINDER SET FOR AUG",
+    "marca_arsenal": "SHS",
+    "categoria": "KITS DE UPGRADE",
+    "img": "https://www.arsenalsports.com/img/27884/produtos/400/cc5ae0dba50a064ebf32c81af24b50eb.jpg"
+   },
+   "orig": "Bore Up Cylinder Set for AUG"
+  },
+  {
    "sku": "199483",
    "nome": "Cilindro Bore Up Kit para M4",
    "marca": "SHS",
@@ -86714,28 +86714,6 @@
    "orig": "HPA Regulator HPA Max 180PSI with Remote"
   },
   {
-   "sku": "288934",
-   "nome": "HPA Tank 48cl/4500 (749CC) carbono M18X1.5",
-   "marca": "Armadillo",
-   "grupo": "Peças internas",
-   "cat": "HPA",
-   "sub": "",
-   "specs": "",
-   "usd": 158.0,
-   "disponivel": true,
-   "img": "img/28834.webp",
-   "arsenal": {
-    "id": 28834,
-    "url": "https://www.arsenalsports.com/produto/armadillo-hpa-tank-48cl4500-749cc-carbon-m18x15-28834.html",
-    "ref": "288934",
-    "nome": "ARMADILLO HPA TANK 48CL/4500 (749CC) CARBON M18X1.5",
-    "marca_arsenal": "ARMADILLO",
-    "categoria": "HPA PEÇAS E ACESSORIOS",
-    "img": "https://www.arsenalsports.com/img/28834/produtos/400/8f1ed3e03a6141d6f5c76376d0504308.png"
-   },
-   "orig": "HPA Tank 48cl/4500 (749CC) Carbon M18X1.5"
-  },
-  {
    "sku": "56540",
    "nome": "HPA Tank 48cl/4500 (749CC) carbono M18X1.5",
    "marca": "Armadillo",
@@ -86754,6 +86732,28 @@
     "marca_arsenal": "ARMADILLO",
     "categoria": "HPA PEÇAS E ACESSORIOS",
     "img": "https://www.arsenalsports.com/img/35482/produtos/400/8c44c187c25826a1397e1ed2caa9e6cf.jpg"
+   },
+   "orig": "HPA Tank 48cl/4500 (749CC) Carbon M18X1.5"
+  },
+  {
+   "sku": "288934",
+   "nome": "HPA Tank 48cl/4500 (749CC) carbono M18X1.5",
+   "marca": "Armadillo",
+   "grupo": "Peças internas",
+   "cat": "HPA",
+   "sub": "",
+   "specs": "",
+   "usd": 158.0,
+   "disponivel": true,
+   "img": "img/28834.webp",
+   "arsenal": {
+    "id": 28834,
+    "url": "https://www.arsenalsports.com/produto/armadillo-hpa-tank-48cl4500-749cc-carbon-m18x15-28834.html",
+    "ref": "288934",
+    "nome": "ARMADILLO HPA TANK 48CL/4500 (749CC) CARBON M18X1.5",
+    "marca_arsenal": "ARMADILLO",
+    "categoria": "HPA PEÇAS E ACESSORIOS",
+    "img": "https://www.arsenalsports.com/img/28834/produtos/400/8f1ed3e03a6141d6f5c76376d0504308.png"
    },
    "orig": "HPA Tank 48cl/4500 (749CC) Carbon M18X1.5"
   },
@@ -89515,8 +89515,8 @@
    "cat": "Unidade tracer",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 88.0,
+   "disponivel": true,
    "img": "img/26440.webp",
    "arsenal": {
     "id": 26440,
@@ -89537,8 +89537,8 @@
    "cat": "Unidade tracer",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 88.0,
+   "disponivel": true,
    "img": "img/21693.webp",
    "arsenal": {
     "id": 21693,
@@ -89581,8 +89581,8 @@
    "cat": "Unidade tracer",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 62.0,
+   "disponivel": true,
    "img": "img/32035.webp",
    "arsenal": {
     "id": 32035,
@@ -89603,8 +89603,8 @@
    "cat": "Unidade tracer",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 58.0,
+   "disponivel": true,
    "img": "img/32037.webp",
    "arsenal": {
     "id": 32037,
@@ -89647,8 +89647,8 @@
    "cat": "Unidade tracer",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 55.0,
+   "disponivel": true,
    "img": "img/32038.webp",
    "arsenal": {
     "id": 32038,
@@ -89933,8 +89933,8 @@
    "cat": "Unidade tracer",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 119.0,
+   "disponivel": true,
    "img": "img/32048.webp",
    "arsenal": {
     "id": 32048,
@@ -89955,8 +89955,8 @@
    "cat": "Unidade tracer",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 119.0,
+   "disponivel": true,
    "img": "img/32047.webp",
    "arsenal": {
     "id": 32047,
@@ -89977,8 +89977,8 @@
    "cat": "Unidade tracer",
    "sub": "",
    "specs": "",
-   "usd": null,
-   "disponivel": false,
+   "usd": 72.0,
+   "disponivel": true,
    "img": "img/26444.webp",
    "arsenal": {
     "id": 26444,
