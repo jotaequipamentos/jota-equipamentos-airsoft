@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T14:34:27-03:00",
+ "atualizado_em": "2026-12-24T20:25:55-03:00",
  "fonte": "https://www.arsenalsports.com",
  "estrutura": [
   {
@@ -2078,28 +2078,6 @@
     "img": "https://www.arsenalsports.com/img/21532/produtos/400/010d68a73826b1cf93cff8523853683a.jpg"
    },
    "orig": "Trigger Adjustable for AAP01 Black"
-  },
-  {
-   "sku": "49689",
-   "nome": "Gatilho Adjustable para AAP01 vermelho",
-   "marca": "Action Army",
-   "grupo": "Peças AAP01",
-   "cat": "Gatilho, hammer e sear",
-   "sub": "AAP01",
-   "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/21533.webp",
-   "arsenal": {
-    "id": 21533,
-    "url": "https://www.arsenalsports.com/produto/action-army-trigger-adjustable-for-aap01-red-21533.html",
-    "ref": "49689",
-    "nome": "ACTION ARMY TRIGGER ADJUSTABLE FOR AAP01 RED",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "TRIGGERS",
-    "img": "https://www.arsenalsports.com/img/21533/produtos/400/b94acc3ad34523d93e0cfe93b05787c0.jpg"
-   },
-   "orig": "Trigger Adjustable for AAP01 Red"
   },
   {
    "sku": "321556",
@@ -7404,28 +7382,6 @@
    "orig": "Magwell CNC for AAP01 Black"
   },
   {
-   "sku": "283588",
-   "nome": "Magwell CNC para AAP01 vermelho",
-   "marca": "Action Army",
-   "grupo": "Peças AAP01",
-   "cat": "Magwell, grip e apoio",
-   "sub": "AAP01",
-   "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/21527.webp",
-   "arsenal": {
-    "id": 21527,
-    "url": "https://www.arsenalsports.com/produto/action-army-magwell-cnc-for-aap01-red-21527.html",
-    "ref": "283588",
-    "nome": "ACTION ARMY MAGWELL CNC FOR AAP01 RED",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "MAGWELLS",
-    "img": "https://www.arsenalsports.com/img/21527/produtos/400/97308dccb1e992518ba975fc6000b9fe.jpg"
-   },
-   "orig": "Magwell CNC for AAP01 Red"
-  },
-  {
    "sku": "101110",
    "nome": "Thumb Stopper para AAP01 prata",
    "marca": "Action Army",
@@ -8018,50 +7974,6 @@
     "img": "https://www.arsenalsports.com/img/34164/produtos/400/35df3f2b92c8ad3fea62267c6b7085d4.jpg"
    },
    "orig": "Charging Handle for AAP01 Black"
-  },
-  {
-   "sku": "423601",
-   "nome": "Charging Handle para AAP01 vermelho",
-   "marca": "Action Army",
-   "grupo": "Peças AAP01",
-   "cat": "Alavancas, travas e seletor",
-   "sub": "AAP01",
-   "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/21521.webp",
-   "arsenal": {
-    "id": 21521,
-    "url": "https://www.arsenalsports.com/produto/action-army-charging-handle-for-aap01-red-21521.html",
-    "ref": "423601",
-    "nome": "ACTION ARMY CHARGING HANDLE FOR AAP01 RED",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "COCKING HANDLES",
-    "img": "https://www.arsenalsports.com/img/21521/produtos/400/3853e6f7180f2ed7287935ef7351a334.jpg"
-   },
-   "orig": "Charging Handle for AAP01 Red"
-  },
-  {
-   "sku": "353519",
-   "nome": "Charging Ring para AAP01 preto",
-   "marca": "Action Army",
-   "grupo": "Peças AAP01",
-   "cat": "Alavancas, travas e seletor",
-   "sub": "AAP01",
-   "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/21522.webp",
-   "arsenal": {
-    "id": 21522,
-    "url": "https://www.arsenalsports.com/produto/action-army-charging-ring-for-aap01-black-21522.html",
-    "ref": "353519",
-    "nome": "ACTION ARMY CHARGING RING FOR AAP01 BLACK",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "COCKING HANDLES",
-    "img": "https://www.arsenalsports.com/img/21522/produtos/400/e0c62cabe424f0f5bc38f3d4edb8258f.jpg"
-   },
-   "orig": "Charging Ring for AAP01 Black"
   },
   {
    "sku": "425346",
@@ -9690,28 +9602,6 @@
     "img": "https://www.arsenalsports.com/img/31698/produtos/400/66c0c6dcfe1c7da67a77cf147e092dce.jpg"
    },
    "orig": "Spring Short Stroke Kit 140% for AAP01"
-  },
-  {
-   "sku": "103640",
-   "nome": "Mount Base RMR & Front Sight Set para AAP01",
-   "marca": "Action Army",
-   "grupo": "Peças AAP01",
-   "cat": "Miras, trilhos e montagens",
-   "sub": "AAP01",
-   "specs": "Compatível: AAP01",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/24662.webp",
-   "arsenal": {
-    "id": 24662,
-    "url": "https://www.arsenalsports.com/produto/action-army-mount-base-rmr--front-sight-set-for-aap01-24662.html",
-    "ref": "103640",
-    "nome": "ACTION ARMY MOUNT BASE RMR & FRONT SIGHT SET FOR AAP01",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "MOUNTS, BASE & RAILS",
-    "img": "https://www.arsenalsports.com/img/24662/produtos/400/2c521a410ab3f6b03451432f431d32fb.jpg"
-   },
-   "orig": "Mount Base RMR & Front Sight Set for AAP01"
   },
   {
    "sku": "423588",
@@ -15302,28 +15192,6 @@
    "orig": "Magazine 29R Aluminum for Hi-Capa Series"
   },
   {
-   "sku": "500357",
-   "nome": "EMG Armorer Works Magazine 40 BBs Extended para 2011 Hi-Capa série prata",
-   "marca": "Taran Tactical",
-   "grupo": "Magazines",
-   "cat": "Pistola",
-   "sub": "Outros",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/29379.webp",
-   "arsenal": {
-    "id": 29379,
-    "url": "https://www.arsenalsports.com/produto/taran-tactical-emg-armorer-works-magazine-40r-extended-for-2011-hicapa-series-silver-29379.html",
-    "ref": "500357",
-    "nome": "TARAN TACTICAL EMG ARMORER WORKS MAGAZINE 40R EXTENDED FOR 2011 HI-CAPA SERIES SILVER",
-    "marca_arsenal": "TARAN TACTICAL",
-    "categoria": "MAGAZINES PARA PISTOLAS",
-    "img": "https://www.arsenalsports.com/img/29379/produtos/400/87783e0cfc89dd9ab705f3dc98c1c733.jpg"
-   },
-   "orig": "EMG Armorer Works Magazine 40R Extended for 2011 Hi-Capa Series Silver"
-  },
-  {
    "sku": "419727",
    "nome": "EMG Armorer Works Magazine 40 BBs Extended para 2011 Hi-Capa série prata",
    "marca": "Taran Tactical",
@@ -15342,6 +15210,28 @@
     "marca_arsenal": "TARAN TACTICAL",
     "categoria": "MAGAZINES PARA PISTOLAS",
     "img": "https://www.arsenalsports.com/img/24151/produtos/400/92a067c0f353b6e50f9074893cb8d787.jpg"
+   },
+   "orig": "EMG Armorer Works Magazine 40R Extended for 2011 Hi-Capa Series Silver"
+  },
+  {
+   "sku": "500357",
+   "nome": "EMG Armorer Works Magazine 40 BBs Extended para 2011 Hi-Capa série prata",
+   "marca": "Taran Tactical",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/29379.webp",
+   "arsenal": {
+    "id": 29379,
+    "url": "https://www.arsenalsports.com/produto/taran-tactical-emg-armorer-works-magazine-40r-extended-for-2011-hicapa-series-silver-29379.html",
+    "ref": "500357",
+    "nome": "TARAN TACTICAL EMG ARMORER WORKS MAGAZINE 40R EXTENDED FOR 2011 HI-CAPA SERIES SILVER",
+    "marca_arsenal": "TARAN TACTICAL",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/29379/produtos/400/87783e0cfc89dd9ab705f3dc98c1c733.jpg"
    },
    "orig": "EMG Armorer Works Magazine 40R Extended for 2011 Hi-Capa Series Silver"
   },
@@ -30130,28 +30020,6 @@
    "orig": "PCC Conversion Kit for AK Series"
   },
   {
-   "sku": "330244",
-   "nome": "HPA adaptador para Kj Works / WE Magazine",
-   "marca": "Action Army",
-   "grupo": "Magazines",
-   "cat": "Peças de magazine",
-   "sub": "",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/11935.webp",
-   "arsenal": {
-    "id": 11935,
-    "url": "https://www.arsenalsports.com/produto/action-army-hpa-adapter-for-kj-works--we-magazine-11935.html",
-    "ref": "330244",
-    "nome": "ACTION ARMY HPA ADAPTER FOR KJ WORKS / WE MAGAZINE",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "PECAS E ACESSORIOS PARA MAGAZINES",
-    "img": "https://www.arsenalsports.com/img/11935/produtos/400/00330361d807f21afb9eda1d481e400c.jpg"
-   },
-   "orig": "HPA Adapter for Kj Works / WE Magazine"
-  },
-  {
    "sku": "330251",
    "nome": "HPA adaptador para Marui",
    "marca": "Action Army",
@@ -34948,28 +34816,6 @@
    "orig": "BBS Green Tracer 0.25g / 2700R Bottle"
   },
   {
-   "sku": "203159",
-   "nome": "BBS vermelho Tracer 0.25g / 2700R garrafa",
-   "marca": "G&G",
-   "grupo": "BBs",
-   "cat": "0.23g e 0.25g",
-   "sub": "",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/17590.webp",
-   "arsenal": {
-    "id": 17590,
-    "url": "https://www.arsenalsports.com/produto/gg-bbs-red-tracer-025g--2700r-bottle-17590.html",
-    "ref": "203159",
-    "nome": "G&G BBS RED TRACER 0.25G / 2700R BOTTLE",
-    "marca_arsenal": "G&G",
-    "categoria": "BBS 0.25g",
-    "img": "https://www.arsenalsports.com/img/17590/produtos/400/19e4d42acb334cf553d9cf093bbc3fdb.jpg"
-   },
-   "orig": "BBS Red Tracer 0.25g / 2700R Bottle"
-  },
-  {
    "sku": "259316",
    "nome": "BBS 0.23g / 1KG Platinum branco",
    "marca": "Kingarms",
@@ -39018,28 +38864,6 @@
    "orig": "Bateria LIPO 1500mAh 11.1v 20C Stick TYPE with Tamiya Female Plug"
   },
   {
-   "sku": "539562",
-   "nome": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE com Deans",
-   "marca": "Gama Power",
-   "grupo": "Baterias",
-   "cat": "LiPo",
-   "sub": "11.1V",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/34823.webp",
-   "arsenal": {
-    "id": 34823,
-    "url": "https://www.arsenalsports.com/produto/gama-power-bateria-lipo-1500mah-111v-40c-stick-type-with-deans-34823.html",
-    "ref": "539562",
-    "nome": "GAMA POWER BATERIA LIPO 1500mAh 11.1v 40C STICK TYPE WITH DEANS",
-    "marca_arsenal": "GAMA POWER",
-    "categoria": "Li-Po BATTERIES",
-    "img": "https://www.arsenalsports.com/img/34823/produtos/400/eb20b8ada9e96fe8fa8c7b7d2cfb39aa.jpg"
-   },
-   "orig": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE with Deans"
-  },
-  {
    "sku": "539555",
    "nome": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE com Deans",
    "marca": "Gama Power",
@@ -39058,6 +38882,28 @@
     "marca_arsenal": "GAMA POWER",
     "categoria": "Li-Po BATTERIES",
     "img": "https://www.arsenalsports.com/img/34824/produtos/400/bf87ed988757afe7052f142f931a802d.jpg"
+   },
+   "orig": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE with Deans"
+  },
+  {
+   "sku": "539562",
+   "nome": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE com Deans",
+   "marca": "Gama Power",
+   "grupo": "Baterias",
+   "cat": "LiPo",
+   "sub": "11.1V",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/34823.webp",
+   "arsenal": {
+    "id": 34823,
+    "url": "https://www.arsenalsports.com/produto/gama-power-bateria-lipo-1500mah-111v-40c-stick-type-with-deans-34823.html",
+    "ref": "539562",
+    "nome": "GAMA POWER BATERIA LIPO 1500mAh 11.1v 40C STICK TYPE WITH DEANS",
+    "marca_arsenal": "GAMA POWER",
+    "categoria": "Li-Po BATTERIES",
+    "img": "https://www.arsenalsports.com/img/34823/produtos/400/eb20b8ada9e96fe8fa8c7b7d2cfb39aa.jpg"
    },
    "orig": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE with Deans"
   },
@@ -39392,28 +39238,6 @@
    "orig": "Bateria LIPO 20C / 11.1 / 2200 / 3S1P Tamiya"
   },
   {
-   "sku": "413213",
-   "nome": "Bateria LIPO 25C / 11.1 / 1000 / 3S1P Deans",
-   "marca": "Gens Ace",
-   "grupo": "Baterias",
-   "cat": "LiPo",
-   "sub": "11.1V",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/28186.webp",
-   "arsenal": {
-    "id": 28186,
-    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-25c--111--1000--3s1p-deans-28186.html",
-    "ref": "413213",
-    "nome": "GENS ACE BATERIA LIPO 25C / 11.1 / 1000 / 3S1P DEANS",
-    "marca_arsenal": "GENS ACE",
-    "categoria": "Li-Po BATTERIES",
-    "img": "https://www.arsenalsports.com/img/28186/produtos/400/dacb732df57dca1c7897526df289a88c.jpg"
-   },
-   "orig": "Bateria LIPO 25C / 11.1 / 1000 / 3S1P Deans"
-  },
-  {
    "sku": "414340",
    "nome": "Bateria LIPO 25C / 11.1 / 1000 / 3S1P Deans",
    "marca": "Gens Ace",
@@ -39432,6 +39256,28 @@
     "marca_arsenal": "GENS ACE",
     "categoria": "Li-Po BATTERIES",
     "img": "https://www.arsenalsports.com/img/21180/produtos/400/1cdbc84b2ea45dedba6e793ffdf8a4fd.jpg"
+   },
+   "orig": "Bateria LIPO 25C / 11.1 / 1000 / 3S1P Deans"
+  },
+  {
+   "sku": "413213",
+   "nome": "Bateria LIPO 25C / 11.1 / 1000 / 3S1P Deans",
+   "marca": "Gens Ace",
+   "grupo": "Baterias",
+   "cat": "LiPo",
+   "sub": "11.1V",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/28186.webp",
+   "arsenal": {
+    "id": 28186,
+    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-25c--111--1000--3s1p-deans-28186.html",
+    "ref": "413213",
+    "nome": "GENS ACE BATERIA LIPO 25C / 11.1 / 1000 / 3S1P DEANS",
+    "marca_arsenal": "GENS ACE",
+    "categoria": "Li-Po BATTERIES",
+    "img": "https://www.arsenalsports.com/img/28186/produtos/400/dacb732df57dca1c7897526df289a88c.jpg"
    },
    "orig": "Bateria LIPO 25C / 11.1 / 1000 / 3S1P Deans"
   },
@@ -39876,28 +39722,6 @@
    "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
   },
   {
-   "sku": "422659",
-   "nome": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P",
-   "marca": "Gens Ace",
-   "grupo": "Baterias",
-   "cat": "LiPo",
-   "sub": "11.1V",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/21172.webp",
-   "arsenal": {
-    "id": 21172,
-    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-25c--111v--1200--3s1p-21172.html",
-    "ref": "422659",
-    "nome": "GENS ACE BATERIA LIPO 25C / 11.1V / 1200 / 3S1P",
-    "marca_arsenal": "GENS ACE",
-    "categoria": "Li-Po BATTERIES",
-    "img": "https://www.arsenalsports.com/img/21172/produtos/400/161a152eca794f339379e052a7e55117.jpg"
-   },
-   "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
-  },
-  {
    "sku": "389334",
    "nome": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P",
    "marca": "Gens Ace",
@@ -39938,6 +39762,28 @@
     "marca_arsenal": "GENS ACE",
     "categoria": "Li-Po BATTERIES",
     "img": "https://www.arsenalsports.com/img/15717/produtos/400/6ae1adbae86ad6bb48aa95bc124b6bc6.jpg"
+   },
+   "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
+  },
+  {
+   "sku": "422659",
+   "nome": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P",
+   "marca": "Gens Ace",
+   "grupo": "Baterias",
+   "cat": "LiPo",
+   "sub": "11.1V",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/21172.webp",
+   "arsenal": {
+    "id": 21172,
+    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-25c--111v--1200--3s1p-21172.html",
+    "ref": "422659",
+    "nome": "GENS ACE BATERIA LIPO 25C / 11.1V / 1200 / 3S1P",
+    "marca_arsenal": "GENS ACE",
+    "categoria": "Li-Po BATTERIES",
+    "img": "https://www.arsenalsports.com/img/21172/produtos/400/161a152eca794f339379e052a7e55117.jpg"
    },
    "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
   },
@@ -40228,28 +40074,6 @@
    "orig": "Bateria LIPO 35C / 11.1 / 2200 / 3S1P Deans"
   },
   {
-   "sku": "80477",
-   "nome": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans",
-   "marca": "Gens Ace",
-   "grupo": "Baterias",
-   "cat": "LiPo",
-   "sub": "11.1V",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/29494.webp",
-   "arsenal": {
-    "id": 29494,
-    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-45c--111--1000--3s1p-deans-29494.html",
-    "ref": "80477",
-    "nome": "GENS ACE BATERIA LIPO 45C / 11.1 / 1000 / 3S1P DEANS",
-    "marca_arsenal": "GENS ACE",
-    "categoria": "Li-Po BATTERIES",
-    "img": "https://www.arsenalsports.com/img/29494/produtos/400/545e279d2def659ed5299a2fbfc00a61.jpg"
-   },
-   "orig": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans"
-  },
-  {
    "sku": "117227",
    "nome": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans",
    "marca": "Gens Ace",
@@ -40268,6 +40092,28 @@
     "marca_arsenal": "GENS ACE",
     "categoria": "Li-Po BATTERIES",
     "img": "https://www.arsenalsports.com/img/29495/produtos/400/81f7673ed0591fd877f629ea4079d64c.png"
+   },
+   "orig": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans"
+  },
+  {
+   "sku": "80477",
+   "nome": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans",
+   "marca": "Gens Ace",
+   "grupo": "Baterias",
+   "cat": "LiPo",
+   "sub": "11.1V",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/29494.webp",
+   "arsenal": {
+    "id": 29494,
+    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-45c--111--1000--3s1p-deans-29494.html",
+    "ref": "80477",
+    "nome": "GENS ACE BATERIA LIPO 45C / 11.1 / 1000 / 3S1P DEANS",
+    "marca_arsenal": "GENS ACE",
+    "categoria": "Li-Po BATTERIES",
+    "img": "https://www.arsenalsports.com/img/29494/produtos/400/545e279d2def659ed5299a2fbfc00a61.jpg"
    },
    "orig": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans"
   },
@@ -43130,28 +42976,6 @@
     "img": "https://www.arsenalsports.com/img/11994/produtos/400/10116c1ee7c0a73841aec83f6af64b42.jpg"
    },
    "orig": "Inner Barrel Precision 6.03/370MM for AEG"
-  },
-  {
-   "sku": "329620",
-   "nome": "Precisão Cano interno 6.03/410mm para AEG M4+",
-   "marca": "Action Army",
-   "grupo": "Canos internos",
-   "cat": "AEG",
-   "sub": "6.02mm a 6.03mm",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/11973.webp",
-   "arsenal": {
-    "id": 11973,
-    "url": "https://www.arsenalsports.com/produto/action-army-precision-inner-barrel-603410mm-for-aeg-m4-11973.html",
-    "ref": "329620",
-    "nome": "ACTION ARMY PRECISION INNER BARREL 6.03/410MM FOR AEG M4+",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "CANOS DE PRECISÃO INTERNOS",
-    "img": "https://www.arsenalsports.com/img/11973/produtos/400/4c94f52a9bf71711806d46dccdadaa51.jpg"
-   },
-   "orig": "Precision Inner Barrel 6.03/410MM for AEG M4+"
   },
   {
    "sku": "329651",
@@ -49402,28 +49226,6 @@
    "orig": "Inner Barrel S+ Unbridged GBB MK23 132mm Bucking H.L.R."
   },
   {
-   "sku": "329804",
-   "nome": "Cano interno precisão Masamune 6.01/300mm para VSR-10 G-Spec",
-   "marca": "Action Army",
-   "grupo": "Canos internos",
-   "cat": "Sniper",
-   "sub": "6.01mm",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/11991.webp",
-   "arsenal": {
-    "id": 11991,
-    "url": "https://www.arsenalsports.com/produto/action-army-inner-barrel-precision-masamune-601300mm-for-vsr10-gspec-11991.html",
-    "ref": "329804",
-    "nome": "ACTION ARMY INNER BARREL PRECISION MASAMUNE 6.01/300MM FOR VSR-10 G-SPEC",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "INNER BARRELS",
-    "img": "https://www.arsenalsports.com/img/11991/produtos/400/d12fb4dc14ed331267dbef987e6b3354.jpg"
-   },
-   "orig": "Inner Barrel Precision Masamune 6.01/300MM for VSR-10 G-Spec"
-  },
-  {
    "sku": "329781",
    "nome": "Cano interno precisão Masamune 6.01/430mm para VSR-10",
    "marca": "Action Army",
@@ -49620,28 +49422,6 @@
     "img": "https://www.arsenalsports.com/img/12639/produtos/400/e4aeea0b66a4ed4d901624cb07ea6667.jpg"
    },
    "orig": "Inner Barrel 6.01/433MM Precision for TYPE 89 / BAR10 / VSR-10"
-  },
-  {
-   "sku": "329699",
-   "nome": "Precisão Cano interno 6.03/300mm para VSR-10 G-Spec",
-   "marca": "Action Army",
-   "grupo": "Canos internos",
-   "cat": "Sniper",
-   "sub": "6.02mm a 6.03mm",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/11980.webp",
-   "arsenal": {
-    "id": 11980,
-    "url": "https://www.arsenalsports.com/produto/action-army-precision-inner-barrel-603300mm-for-vsr10-gspec-11980.html",
-    "ref": "329699",
-    "nome": "ACTION ARMY PRECISION INNER BARREL 6.03/300MM FOR VSR-10 G-SPEC",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "INNER BARRELS",
-    "img": "https://www.arsenalsports.com/img/11980/produtos/400/e32857262eaa717a17e903c4e1f256ed.jpg"
-   },
-   "orig": "Precision Inner Barrel 6.03/300MM for VSR-10 G-Spec"
   },
   {
    "sku": "329675",
@@ -51382,28 +51162,6 @@
    "orig": "Inner Barrel GBB 229mm"
   },
   {
-   "sku": "109932",
-   "nome": "Cano interno GBB 300mm",
-   "marca": "Poseidon",
-   "grupo": "Canos internos",
-   "cat": "GBBR e PTW",
-   "sub": "Diâmetro não informado",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/22649.webp",
-   "arsenal": {
-    "id": 22649,
-    "url": "https://www.arsenalsports.com/produto/poseidon-inner-barrel-gbb-300mm-22649.html",
-    "ref": "109932",
-    "nome": "POSEIDON INNER BARREL GBB 300MM",
-    "marca_arsenal": "POSEIDON",
-    "categoria": "INNER BARRELS",
-    "img": "https://www.arsenalsports.com/img/22649/produtos/400/b6aa1a03f65e3fbe08b0e9a8170c4b46.jpg"
-   },
-   "orig": "Inner Barrel GBB 300mm"
-  },
-  {
    "sku": "161558",
    "nome": "Cano interno GBB 363mm",
    "marca": "Poseidon",
@@ -52018,28 +51776,6 @@
     "img": "https://www.arsenalsports.com/img/13675/produtos/400/8969680e1a3fb100e773c7bb37e50914.jpg"
    },
    "orig": "Inner Barrel Spacer Set for CA M24 Ltr"
-  },
-  {
-   "sku": "330275",
-   "nome": "Espaçador de cano Set para VSR-10",
-   "marca": "Action Army",
-   "grupo": "Canos internos",
-   "cat": "Estabilizadores e espaçadores",
-   "sub": "Diâmetro não informado",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/11938.webp",
-   "arsenal": {
-    "id": 11938,
-    "url": "https://www.arsenalsports.com/produto/action-army-inner-barrel-spacer-set-for-vsr10-11938.html",
-    "ref": "330275",
-    "nome": "ACTION ARMY INNER BARREL SPACER SET FOR VSR-10",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "INNER BARRELS",
-    "img": "https://www.arsenalsports.com/img/11938/produtos/400/230f602a7c7224ec3fdf0be6f44df746.jpg"
-   },
-   "orig": "Inner Barrel Spacer Set for VSR-10"
   },
   {
    "sku": "361576",
@@ -52944,28 +52680,6 @@
    "orig": "Gearbox Complete Rear Wire Set for M4 Series"
   },
   {
-   "sku": "485609",
-   "nome": "Gearbox completa QD VER. 2 com ETU e Hi-Torque Motor para M4",
-   "marca": "Cyma",
-   "grupo": "Peças internas",
-   "cat": "Gearbox",
-   "sub": "Gearbox completa",
-   "specs": "",
-   "usd": 78.0,
-   "disponivel": true,
-   "img": "img/29965.webp",
-   "arsenal": {
-    "id": 29965,
-    "url": "https://www.arsenalsports.com/produto/cyma-gearbox-complete-qd-ver-2-with-etu-and-hitorque-motor-for-m4-29965.html",
-    "ref": "485609",
-    "nome": "CYMA GEARBOX COMPLETE QD VER. 2 WITH ETU AND HI-TORQUE MOTOR FOR M4",
-    "marca_arsenal": "CYMA",
-    "categoria": "GEARBOX",
-    "img": "https://www.arsenalsports.com/img/29965/produtos/400/366a1e3473e7b07bfa0eb39e1bf00020.jpg"
-   },
-   "orig": "Gearbox Complete QD VER. 2 with ETU and Hi-Torque Motor for M4"
-  },
-  {
    "sku": "485722",
    "nome": "Gearbox completa QD VER. 2 com ETU e Hi-Torque Motor para M4",
    "marca": "Cyma",
@@ -53006,6 +52720,28 @@
     "marca_arsenal": "CYMA",
     "categoria": "GEARBOX",
     "img": "https://www.arsenalsports.com/img/29968/produtos/400/8e16fa1ab8d79320e416b5fce07d9278.jpg"
+   },
+   "orig": "Gearbox Complete QD VER. 2 with ETU and Hi-Torque Motor for M4"
+  },
+  {
+   "sku": "485609",
+   "nome": "Gearbox completa QD VER. 2 com ETU e Hi-Torque Motor para M4",
+   "marca": "Cyma",
+   "grupo": "Peças internas",
+   "cat": "Gearbox",
+   "sub": "Gearbox completa",
+   "specs": "",
+   "usd": 78.0,
+   "disponivel": true,
+   "img": "img/29965.webp",
+   "arsenal": {
+    "id": 29965,
+    "url": "https://www.arsenalsports.com/produto/cyma-gearbox-complete-qd-ver-2-with-etu-and-hitorque-motor-for-m4-29965.html",
+    "ref": "485609",
+    "nome": "CYMA GEARBOX COMPLETE QD VER. 2 WITH ETU AND HI-TORQUE MOTOR FOR M4",
+    "marca_arsenal": "CYMA",
+    "categoria": "GEARBOX",
+    "img": "https://www.arsenalsports.com/img/29965/produtos/400/366a1e3473e7b07bfa0eb39e1bf00020.jpg"
    },
    "orig": "Gearbox Complete QD VER. 2 with ETU and Hi-Torque Motor for M4"
   },
@@ -59830,6 +59566,28 @@
    "orig": "Piston 15 Teeth Metal"
   },
   {
+   "sku": "560511",
+   "nome": "Pistão alumínio com rolamento para M4",
+   "marca": "Cyma",
+   "grupo": "Peças internas",
+   "cat": "Pistão e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 8.0,
+   "disponivel": true,
+   "img": "img/34040.webp",
+   "arsenal": {
+    "id": 34040,
+    "url": "https://www.arsenalsports.com/produto/cyma-piston-aluminum-with-bearing-for-m4-34040.html",
+    "ref": "560511",
+    "nome": "CYMA PISTON ALUMINUM WITH BEARING FOR M4",
+    "marca_arsenal": "CYMA",
+    "categoria": "PISTON HEADS",
+    "img": "https://www.arsenalsports.com/img/34040/produtos/400/1192c8efb0fb06397c107f733cac94d2.png"
+   },
+   "orig": "Piston Aluminum with Bearing for M4"
+  },
+  {
    "sku": "560528",
    "nome": "Pistão alumínio com rolamento para M4",
    "marca": "Cyma",
@@ -59870,28 +59628,6 @@
     "marca_arsenal": "CYMA",
     "categoria": "PISTON HEADS",
     "img": "https://www.arsenalsports.com/img/34039/produtos/400/80651a61e04ced9fe9a7ea3f3d5c2b75.png"
-   },
-   "orig": "Piston Aluminum with Bearing for M4"
-  },
-  {
-   "sku": "560511",
-   "nome": "Pistão alumínio com rolamento para M4",
-   "marca": "Cyma",
-   "grupo": "Peças internas",
-   "cat": "Pistão e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 8.0,
-   "disponivel": true,
-   "img": "img/34040.webp",
-   "arsenal": {
-    "id": 34040,
-    "url": "https://www.arsenalsports.com/produto/cyma-piston-aluminum-with-bearing-for-m4-34040.html",
-    "ref": "560511",
-    "nome": "CYMA PISTON ALUMINUM WITH BEARING FOR M4",
-    "marca_arsenal": "CYMA",
-    "categoria": "PISTON HEADS",
-    "img": "https://www.arsenalsports.com/img/34040/produtos/400/1192c8efb0fb06397c107f733cac94d2.png"
    },
    "orig": "Piston Aluminum with Bearing for M4"
   },
@@ -61062,28 +60798,6 @@
    "orig": "Piston 14 Teeth Blue"
   },
   {
-   "sku": "370707",
-   "nome": "Pistão 14TEETH",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Pistão e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 6.0,
-   "disponivel": true,
-   "img": "img/14832.webp",
-   "arsenal": {
-    "id": 14832,
-    "url": "https://www.arsenalsports.com/produto/shs-piston-14teeth-14832.html",
-    "ref": "370707",
-    "nome": "SHS PISTON 14TEETH",
-    "marca_arsenal": "SHS",
-    "categoria": "PISTONS",
-    "img": "https://www.arsenalsports.com/img/14832/produtos/400/2ced029ccb3a829705f6689c6a4b6ea7.jpg"
-   },
-   "orig": "Piston 14TEETH"
-  },
-  {
    "sku": "336772",
    "nome": "Pistão 14TEETH",
    "marca": "SHS",
@@ -61102,6 +60816,28 @@
     "marca_arsenal": "SHS",
     "categoria": "PISTONS",
     "img": "https://www.arsenalsports.com/img/12560/produtos/400/d5e6bae104579e8f3a69d93b8acd1366.jpg"
+   },
+   "orig": "Piston 14TEETH"
+  },
+  {
+   "sku": "370707",
+   "nome": "Pistão 14TEETH",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Pistão e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 6.0,
+   "disponivel": true,
+   "img": "img/14832.webp",
+   "arsenal": {
+    "id": 14832,
+    "url": "https://www.arsenalsports.com/produto/shs-piston-14teeth-14832.html",
+    "ref": "370707",
+    "nome": "SHS PISTON 14TEETH",
+    "marca_arsenal": "SHS",
+    "categoria": "PISTONS",
+    "img": "https://www.arsenalsports.com/img/14832/produtos/400/2ced029ccb3a829705f6689c6a4b6ea7.jpg"
    },
    "orig": "Piston 14TEETH"
   },
@@ -62008,28 +61744,6 @@
    "orig": "Cylinder Set for M870"
   },
   {
-   "sku": "547772",
-   "nome": "Cilindro Set para SR25",
-   "marca": "A&K",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 19.0,
-   "disponivel": true,
-   "img": "img/32308.webp",
-   "arsenal": {
-    "id": 32308,
-    "url": "https://www.arsenalsports.com/produto/ak-cylinder-set-for-sr25-32308.html",
-    "ref": "547772",
-    "nome": "A&K CYLINDER SET FOR SR25",
-    "marca_arsenal": "A&K",
-    "categoria": "CYLINDERS",
-    "img": "https://www.arsenalsports.com/img/32308/produtos/400/cc6ebb32a277bafa423f903bb2fefdc5.jpg"
-   },
-   "orig": "Cylinder Set for SR25"
-  },
-  {
    "sku": "547673",
    "nome": "Cilindro Set para SR25",
    "marca": "A&K",
@@ -62048,6 +61762,28 @@
     "marca_arsenal": "A&K",
     "categoria": "CYLINDERS",
     "img": "https://www.arsenalsports.com/img/32307/produtos/400/4f962c9585a08784e2bc3c28c7f14909.jpg"
+   },
+   "orig": "Cylinder Set for SR25"
+  },
+  {
+   "sku": "547772",
+   "nome": "Cilindro Set para SR25",
+   "marca": "A&K",
+   "grupo": "Peças internas",
+   "cat": "Cilindro e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 19.0,
+   "disponivel": true,
+   "img": "img/32308.webp",
+   "arsenal": {
+    "id": 32308,
+    "url": "https://www.arsenalsports.com/produto/ak-cylinder-set-for-sr25-32308.html",
+    "ref": "547772",
+    "nome": "A&K CYLINDER SET FOR SR25",
+    "marca_arsenal": "A&K",
+    "categoria": "CYLINDERS",
+    "img": "https://www.arsenalsports.com/img/32308/produtos/400/cc6ebb32a277bafa423f903bb2fefdc5.jpg"
    },
    "orig": "Cylinder Set for SR25"
   },
@@ -62160,28 +61896,6 @@
     "img": "https://www.arsenalsports.com/img/34167/produtos/400/b89cc9e7e322866d85f67ccdf6fbe170.jpg"
    },
    "orig": "Cylinder Head Aluminum Alloy for M14"
-  },
-  {
-   "sku": "330022",
-   "nome": "Cabeça de cilindro alumínio Alloy para VER. 2",
-   "marca": "Action Army",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/11910.webp",
-   "arsenal": {
-    "id": 11910,
-    "url": "https://www.arsenalsports.com/produto/action-army-cylinder-head--aluminum-alloy-for-ver-2-11910.html",
-    "ref": "330022",
-    "nome": "ACTION ARMY CYLINDER HEAD ALUMINUM ALLOY FOR VER. 2",
-    "marca_arsenal": "ACTION ARMY",
-    "categoria": "CYLINDER HEADS",
-    "img": "https://www.arsenalsports.com/img/11910/produtos/400/cbd090b3bd47012aace19016e5fb3a75.jpg"
-   },
-   "orig": "Cylinder Head Aluminum Alloy for VER. 2"
   },
   {
    "sku": "330039",
@@ -63944,6 +63658,28 @@
    "orig": "Bore Up Cylinder Set Variant for MP5K"
   },
   {
+   "sku": "26796",
+   "nome": "Bore Up Cilindro Set para AUG",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Cilindro e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 24.0,
+   "disponivel": true,
+   "img": "img/27884.webp",
+   "arsenal": {
+    "id": 27884,
+    "url": "https://www.arsenalsports.com/produto/shs-bore-up-cylinder-set-for-aug-27884.html",
+    "ref": "26796",
+    "nome": "SHS BORE UP CYLINDER SET FOR AUG",
+    "marca_arsenal": "SHS",
+    "categoria": "CYLINDERS",
+    "img": "https://www.arsenalsports.com/img/27884/produtos/400/cc5ae0dba50a064ebf32c81af24b50eb.jpg"
+   },
+   "orig": "Bore Up Cylinder Set for AUG"
+  },
+  {
    "sku": "333627",
    "nome": "Bore Up Cilindro Set para AUG",
    "marca": "SHS",
@@ -64054,28 +63790,6 @@
    "orig": "Bore Up Cylinder for MP5K"
   },
   {
-   "sku": "55291",
-   "nome": "Cabeça de cilindro AK série",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 8.0,
-   "disponivel": true,
-   "img": "img/17835.webp",
-   "arsenal": {
-    "id": 17835,
-    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-ak-series-17835.html",
-    "ref": "55291",
-    "nome": "SHS CYLINDER HEAD AK SERIES",
-    "marca_arsenal": "SHS",
-    "categoria": "CYLINDER HEADS",
-    "img": "https://www.arsenalsports.com/img/17835/produtos/400/ca68f583fc17d477a0b46e6e3e230c84.jpg"
-   },
-   "orig": "Cylinder Head AK Series"
-  },
-  {
    "sku": "4930",
    "nome": "Cabeça de cilindro AK série",
    "marca": "SHS",
@@ -64094,6 +63808,28 @@
     "marca_arsenal": "SHS",
     "categoria": "CYLINDER HEADS",
     "img": "https://www.arsenalsports.com/img/17838/produtos/400/c0b503f075a5ee87ec042e0292c8793a.jpg"
+   },
+   "orig": "Cylinder Head AK Series"
+  },
+  {
+   "sku": "55291",
+   "nome": "Cabeça de cilindro AK série",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Cilindro e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 8.0,
+   "disponivel": true,
+   "img": "img/17835.webp",
+   "arsenal": {
+    "id": 17835,
+    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-ak-series-17835.html",
+    "ref": "55291",
+    "nome": "SHS CYLINDER HEAD AK SERIES",
+    "marca_arsenal": "SHS",
+    "categoria": "CYLINDER HEADS",
+    "img": "https://www.arsenalsports.com/img/17835/produtos/400/ca68f583fc17d477a0b46e6e3e230c84.jpg"
    },
    "orig": "Cylinder Head AK Series"
   },
@@ -64120,28 +63856,6 @@
    "orig": "Cylinder Head AUG & Sig 550 VER. 3"
   },
   {
-   "sku": "42697",
-   "nome": "Cabeça de cilindro G36",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 6.0,
-   "disponivel": true,
-   "img": "img/17836.webp",
-   "arsenal": {
-    "id": 17836,
-    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-g36--17836.html",
-    "ref": "42697",
-    "nome": "SHS CYLINDER HEAD G36",
-    "marca_arsenal": "SHS",
-    "categoria": "CYLINDER HEADS",
-    "img": "https://www.arsenalsports.com/img/17836/produtos/400/403df94ee3f935bfc997dafddad724d1.jpg"
-   },
-   "orig": "Cylinder Head G36"
-  },
-  {
    "sku": "58643",
    "nome": "Cabeça de cilindro G36",
    "marca": "SHS",
@@ -64160,6 +63874,28 @@
     "marca_arsenal": "SHS",
     "categoria": "CYLINDER HEADS",
     "img": "https://www.arsenalsports.com/img/17837/produtos/400/38a2fe8bade29af478104a82489c5b8e.jpg"
+   },
+   "orig": "Cylinder Head G36"
+  },
+  {
+   "sku": "42697",
+   "nome": "Cabeça de cilindro G36",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Cilindro e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 6.0,
+   "disponivel": true,
+   "img": "img/17836.webp",
+   "arsenal": {
+    "id": 17836,
+    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-g36--17836.html",
+    "ref": "42697",
+    "nome": "SHS CYLINDER HEAD G36",
+    "marca_arsenal": "SHS",
+    "categoria": "CYLINDER HEADS",
+    "img": "https://www.arsenalsports.com/img/17836/produtos/400/403df94ee3f935bfc997dafddad724d1.jpg"
    },
    "orig": "Cylinder Head G36"
   },
@@ -75934,28 +75670,6 @@
    "orig": "Grip & Motor Slim Lck Dark Red"
   },
   {
-   "sku": "506489",
-   "nome": "Grip & Motor Slim SL Torque preto",
-   "marca": "LCT",
-   "grupo": "Peças internas",
-   "cat": "Motores",
-   "sub": "",
-   "specs": "",
-   "usd": 77.0,
-   "disponivel": true,
-   "img": "img/29857.webp",
-   "arsenal": {
-    "id": 29857,
-    "url": "https://www.arsenalsports.com/produto/lct-grip--motor-slim-sl-torque-black-29857.html",
-    "ref": "506489",
-    "nome": "LCT GRIP & MOTOR SLIM SL TORQUE BLACK",
-    "marca_arsenal": "LCT",
-    "categoria": "MOTORS AND ACESSORIES",
-    "img": "https://www.arsenalsports.com/img/29857/produtos/400/d0672a0c588119f1ef3dc01c93a7f8e1.jpg"
-   },
-   "orig": "Grip & Motor Slim SL Torque Black"
-  },
-  {
    "sku": "506717",
    "nome": "Grip & Motor Slim SL Torque preto",
    "marca": "LCT",
@@ -75974,6 +75688,28 @@
     "marca_arsenal": "LCT",
     "categoria": "MOTORS AND ACESSORIES",
     "img": "https://www.arsenalsports.com/img/29858/produtos/400/2bf42f02162c96fd080be4b567c661e9.jpg"
+   },
+   "orig": "Grip & Motor Slim SL Torque Black"
+  },
+  {
+   "sku": "506489",
+   "nome": "Grip & Motor Slim SL Torque preto",
+   "marca": "LCT",
+   "grupo": "Peças internas",
+   "cat": "Motores",
+   "sub": "",
+   "specs": "",
+   "usd": 77.0,
+   "disponivel": true,
+   "img": "img/29857.webp",
+   "arsenal": {
+    "id": 29857,
+    "url": "https://www.arsenalsports.com/produto/lct-grip--motor-slim-sl-torque-black-29857.html",
+    "ref": "506489",
+    "nome": "LCT GRIP & MOTOR SLIM SL TORQUE BLACK",
+    "marca_arsenal": "LCT",
+    "categoria": "MOTORS AND ACESSORIES",
+    "img": "https://www.arsenalsports.com/img/29857/produtos/400/d0672a0c588119f1ef3dc01c93a7f8e1.jpg"
    },
    "orig": "Grip & Motor Slim SL Torque Black"
   },
@@ -86626,28 +86362,6 @@
    "orig": "Bore-Up Cylinder Set for P90"
   },
   {
-   "sku": "26796",
-   "nome": "Bore Up Cilindro Set para AUG",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Kits de upgrade",
-   "sub": "",
-   "specs": "",
-   "usd": 24.0,
-   "disponivel": true,
-   "img": "img/27884.webp",
-   "arsenal": {
-    "id": 27884,
-    "url": "https://www.arsenalsports.com/produto/shs-bore-up-cylinder-set-for-aug-27884.html",
-    "ref": "26796",
-    "nome": "SHS BORE UP CYLINDER SET FOR AUG",
-    "marca_arsenal": "SHS",
-    "categoria": "KITS DE UPGRADE",
-    "img": "https://www.arsenalsports.com/img/27884/produtos/400/cc5ae0dba50a064ebf32c81af24b50eb.jpg"
-   },
-   "orig": "Bore Up Cylinder Set for AUG"
-  },
-  {
    "sku": "199483",
    "nome": "Cilindro Bore Up Kit para M4",
    "marca": "SHS",
@@ -86714,28 +86428,6 @@
    "orig": "HPA Regulator HPA Max 180PSI with Remote"
   },
   {
-   "sku": "56540",
-   "nome": "HPA Tank 48cl/4500 (749CC) carbono M18X1.5",
-   "marca": "Armadillo",
-   "grupo": "Peças internas",
-   "cat": "HPA",
-   "sub": "",
-   "specs": "",
-   "usd": 149.0,
-   "disponivel": true,
-   "img": "img/35482.webp",
-   "arsenal": {
-    "id": 35482,
-    "url": "https://www.arsenalsports.com/produto/armadillo-hpa-tank-48cl4500-749cc-carbon-m18x15-35482.html",
-    "ref": "56540",
-    "nome": "ARMADILLO HPA TANK 48CL/4500 (749CC) CARBON M18X1.5",
-    "marca_arsenal": "ARMADILLO",
-    "categoria": "HPA PEÇAS E ACESSORIOS",
-    "img": "https://www.arsenalsports.com/img/35482/produtos/400/8c44c187c25826a1397e1ed2caa9e6cf.jpg"
-   },
-   "orig": "HPA Tank 48cl/4500 (749CC) Carbon M18X1.5"
-  },
-  {
    "sku": "288934",
    "nome": "HPA Tank 48cl/4500 (749CC) carbono M18X1.5",
    "marca": "Armadillo",
@@ -86754,6 +86446,28 @@
     "marca_arsenal": "ARMADILLO",
     "categoria": "HPA PEÇAS E ACESSORIOS",
     "img": "https://www.arsenalsports.com/img/28834/produtos/400/8f1ed3e03a6141d6f5c76376d0504308.png"
+   },
+   "orig": "HPA Tank 48cl/4500 (749CC) Carbon M18X1.5"
+  },
+  {
+   "sku": "56540",
+   "nome": "HPA Tank 48cl/4500 (749CC) carbono M18X1.5",
+   "marca": "Armadillo",
+   "grupo": "Peças internas",
+   "cat": "HPA",
+   "sub": "",
+   "specs": "",
+   "usd": 149.0,
+   "disponivel": true,
+   "img": "img/35482.webp",
+   "arsenal": {
+    "id": 35482,
+    "url": "https://www.arsenalsports.com/produto/armadillo-hpa-tank-48cl4500-749cc-carbon-m18x15-35482.html",
+    "ref": "56540",
+    "nome": "ARMADILLO HPA TANK 48CL/4500 (749CC) CARBON M18X1.5",
+    "marca_arsenal": "ARMADILLO",
+    "categoria": "HPA PEÇAS E ACESSORIOS",
+    "img": "https://www.arsenalsports.com/img/35482/produtos/400/8c44c187c25826a1397e1ed2caa9e6cf.jpg"
    },
    "orig": "HPA Tank 48cl/4500 (749CC) Carbon M18X1.5"
   },
