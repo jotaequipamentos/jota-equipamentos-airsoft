@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T23:13:55-03:00",
+ "atualizado_em": "2026-12-29T15:30:57-03:00",
  "fonte": "https://www.arsenalsports.com",
  "estrutura": [
   {
@@ -1354,28 +1354,6 @@
    "orig": "HPA M4 Adapter for AAP01 / G Series Blue / Silver"
   },
   {
-   "sku": "584500",
-   "nome": "HPA M4 adaptador para AAP01 / G série preto / Rainbown",
-   "marca": "CTM-TAC",
-   "grupo": "Peças AAP01",
-   "cat": "Magazines e HPA",
-   "sub": "AAP01",
-   "specs": "Compatível: AAP01, série G (Glock)",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/34792.webp",
-   "arsenal": {
-    "id": 34792,
-    "url": "https://www.arsenalsports.com/produto/ctmtac-hpa-m4-adapter-for-aap01--g-series-black--rainbown-34792.html",
-    "ref": "584500",
-    "nome": "CTM-TAC HPA M4 ADAPTER FOR AAP01 / G SERIES BLACK / RAINBOWN",
-    "marca_arsenal": "CTM-TAC",
-    "categoria": "PECAS E ACESSORIOS PARA MAGAZINES",
-    "img": "https://www.arsenalsports.com/img/34792/produtos/400/c7e2da067ebc1be4ff5be00b5ab8f0e2.png"
-   },
-   "orig": "HPA M4 Adapter for AAP01 / G Series Black / Rainbown"
-  },
-  {
    "sku": "584517",
    "nome": "HPA M4 adaptador para AAP01 / G série preto / Rainbown",
    "marca": "CTM-TAC",
@@ -1394,6 +1372,28 @@
     "marca_arsenal": "CTM-TAC",
     "categoria": "PECAS E ACESSORIOS PARA MAGAZINES",
     "img": "https://www.arsenalsports.com/img/34791/produtos/400/7091ddd85018cf70bdac6c9b0a01f6a6.png"
+   },
+   "orig": "HPA M4 Adapter for AAP01 / G Series Black / Rainbown"
+  },
+  {
+   "sku": "584500",
+   "nome": "HPA M4 adaptador para AAP01 / G série preto / Rainbown",
+   "marca": "CTM-TAC",
+   "grupo": "Peças AAP01",
+   "cat": "Magazines e HPA",
+   "sub": "AAP01",
+   "specs": "Compatível: AAP01, série G (Glock)",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/34792.webp",
+   "arsenal": {
+    "id": 34792,
+    "url": "https://www.arsenalsports.com/produto/ctmtac-hpa-m4-adapter-for-aap01--g-series-black--rainbown-34792.html",
+    "ref": "584500",
+    "nome": "CTM-TAC HPA M4 ADAPTER FOR AAP01 / G SERIES BLACK / RAINBOWN",
+    "marca_arsenal": "CTM-TAC",
+    "categoria": "PECAS E ACESSORIOS PARA MAGAZINES",
+    "img": "https://www.arsenalsports.com/img/34792/produtos/400/c7e2da067ebc1be4ff5be00b5ab8f0e2.png"
    },
    "orig": "HPA M4 Adapter for AAP01 / G Series Black / Rainbown"
   },
@@ -2056,6 +2056,28 @@
     "img": "https://www.arsenalsports.com/img/28217/produtos/400/b2fb827379620c49843689ce76e49080.jpg"
    },
    "orig": "Magazine 32R for GBB G Series / AAP-01 / TP22 Series"
+  },
+  {
+   "sku": "613323",
+   "nome": "Adaptor HPA Magazine M4 para série G & AAP01",
+   "marca": "TTI Airsoft",
+   "grupo": "Peças AAP01",
+   "cat": "Magazines e HPA",
+   "sub": "AAP01",
+   "specs": "Compatível: AAP01, série G (Glock)",
+   "usd": 48.0,
+   "disponivel": true,
+   "img": "img/36791.webp",
+   "arsenal": {
+    "id": 36791,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-adaptor-hpa-magazine-m4-for-g-series--aap01-36791.html",
+    "ref": "613323",
+    "nome": "TTI AIRSOFT ADAPTOR HPA MAGAZINE M4 FOR G SERIES & AAP01",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "SPEEDSOFT",
+    "img": "https://www.arsenalsports.com/img/36791/produtos/400/8282441cbaa08493d49ffbd7573bf913.jpg"
+   },
+   "orig": "Adaptor HPA Magazine M4 for G Series & AAP01"
   },
   {
    "sku": "425360",
@@ -3464,6 +3486,28 @@
     "img": "https://www.arsenalsports.com/img/32432/produtos/400/a171214d0d91c293715de450000b8c26.png"
    },
    "orig": "Trigger Victor for AAP01 / G Series / TP22 Red"
+  },
+  {
+   "sku": "613347",
+   "nome": "Sear com Mola Fort AAP01 & TM G18C",
+   "marca": "TTI Airsoft",
+   "grupo": "Peças AAP01",
+   "cat": "Gatilho, hammer e sear",
+   "sub": "AAP01",
+   "specs": "Compatível: AAP01, série G (Glock)",
+   "usd": 12.0,
+   "disponivel": true,
+   "img": "img/36796.webp",
+   "arsenal": {
+    "id": 36796,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-sear-with-spring-fort-aap01--tm-g18c-36796.html",
+    "ref": "613347",
+    "nome": "TTI AIRSOFT SEAR WITH SPRING FORT AAP01 & TM G18C",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "",
+    "img": "https://www.arsenalsports.com/img/36796/produtos/400/1c6b0ef815f16cf14471d0d36333cb86.jpg"
+   },
+   "orig": "Sear with Spring Fort AAP01 & TM G18C"
   },
   {
    "sku": "415729",
@@ -9096,6 +9140,28 @@
     "img": "https://www.arsenalsports.com/img/31703/produtos/400/b33bec8bf97ff2f0e5b9b6cea5b54721.jpg"
    },
    "orig": "Charge Ring for AAP01 & Galaxy Red"
+  },
+  {
+   "sku": "613330",
+   "nome": "Lock Pin com Mola para AAP01 & TM G18C",
+   "marca": "TTI Airsoft",
+   "grupo": "Peças AAP01",
+   "cat": "Alavancas, travas e seletor",
+   "sub": "AAP01",
+   "specs": "Compatível: AAP01, série G (Glock)",
+   "usd": 12.0,
+   "disponivel": true,
+   "img": "img/36793.webp",
+   "arsenal": {
+    "id": 36793,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-lock-pin-with-spring-for-aap01--tm-g18c-36793.html",
+    "ref": "613330",
+    "nome": "TTI AIRSOFT LOCK PIN WITH SPRING FOR AAP01 & TM G18C",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "PECAS EXCLUSIVAS PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36793/produtos/400/cbc11414a3f295ec3a110b0b4b6b25ac.jpg"
+   },
+   "orig": "Lock Pin with Spring for AAP01 & TM G18C"
   },
   {
    "sku": "419857",
@@ -15258,6 +15324,50 @@
    "orig": "Magazine 26R Aluminum for G Series"
   },
   {
+   "sku": "613620",
+   "nome": "Magazine 28 BBs alumínio Long TYPE para P320 M17 série FDE",
+   "marca": "TTI Airsoft",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": 37.0,
+   "disponivel": true,
+   "img": "img/36775.webp",
+   "arsenal": {
+    "id": 36775,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-28r-aluminum-long-type-for-p320-m17-series-flat-dark-earth-36775.html",
+    "ref": "613620",
+    "nome": "TTI AIRSOFT MAGAZINE 28R ALUMINUM LONG TYPE FOR P320 M17 SERIES FLAT DARK EARTH",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36775/produtos/400/5aec5eec326ec1bd3cf0b047e9ff928c.jpg"
+   },
+   "orig": "Magazine 28R Aluminum Long TYPE for P320 M17 Series Flat Dark Earth"
+  },
+  {
+   "sku": "613613",
+   "nome": "Magazine 28 BBs alumínio Long TYPE para P320 M17 série prata",
+   "marca": "TTI Airsoft",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": 37.0,
+   "disponivel": true,
+   "img": "img/36774.webp",
+   "arsenal": {
+    "id": 36774,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-28r-aluminum-long-type-for-p320-m17-series-silver-36774.html",
+    "ref": "613613",
+    "nome": "TTI AIRSOFT MAGAZINE 28R ALUMINUM LONG TYPE FOR P320 M17 SERIES SILVER",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36774/produtos/400/5e2b65c33b62ad882b03cff04fefdea4.jpg"
+   },
+   "orig": "Magazine 28R Aluminum Long TYPE for P320 M17 Series Silver"
+  },
+  {
    "sku": "514095",
    "nome": "Magazine 29 BBs alumínio para série Hi-Capa",
    "marca": "TTI Airsoft",
@@ -15280,8 +15390,96 @@
    "orig": "Magazine 29R Aluminum for Hi-Capa Series"
   },
   {
+   "sku": "613637",
+   "nome": "Magazine 40 BBs alumínio Medium TYPE para série Hi-Capa",
+   "marca": "TTI Airsoft",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": 55.0,
+   "disponivel": true,
+   "img": "img/36771.webp",
+   "arsenal": {
+    "id": 36771,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-40r-aluminum-medium-type-for-hicapa-series-36771.html",
+    "ref": "613637",
+    "nome": "TTI AIRSOFT MAGAZINE 40R ALUMINUM MEDIUM TYPE FOR HI-CAPA SERIES",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36771/produtos/400/32663dac7dcf32ffcad245a453270190.jpg"
+   },
+   "orig": "Magazine 40R Aluminum Medium TYPE for Hi-Capa Series"
+  },
+  {
+   "sku": "613651",
+   "nome": "Magazine 50 BBs Long TYPE alumínio para série G azul",
+   "marca": "TTI Airsoft",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": 48.0,
+   "disponivel": true,
+   "img": "img/36767.webp",
+   "arsenal": {
+    "id": 36767,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-50r-long-type-aluminum-for-g-series-blue-36767.html",
+    "ref": "613651",
+    "nome": "TTI AIRSOFT MAGAZINE 50R LONG TYPE ALUMINUM FOR G SERIES BLUE",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36767/produtos/400/3f220e4b0c40dff39f8e50cdf30e3761.jpg"
+   },
+   "orig": "Magazine 50R Long TYPE Aluminum for G Series Blue"
+  },
+  {
+   "sku": "613606",
+   "nome": "Magazine 50 BBs Long TYPE alumínio para série G cinza",
+   "marca": "TTI Airsoft",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": 48.0,
+   "disponivel": true,
+   "img": "img/36770.webp",
+   "arsenal": {
+    "id": 36770,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-50r-long-type-aluminum-for-g-series-grey-36770.html",
+    "ref": "613606",
+    "nome": "TTI AIRSOFT MAGAZINE 50R LONG TYPE ALUMINUM FOR G SERIES GREY",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36770/produtos/400/e1dc315ddd3c99e607f9d8a64a1f3e67.jpg"
+   },
+   "orig": "Magazine 50R Long TYPE Aluminum for G Series Grey"
+  },
+  {
+   "sku": "613590",
+   "nome": "Magazine 50 BBs Long TYPE alumínio para série G prata",
+   "marca": "TTI Airsoft",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": 48.0,
+   "disponivel": true,
+   "img": "img/36769.webp",
+   "arsenal": {
+    "id": 36769,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-50r-long-type-aluminum-for-g-series-silver-36769.html",
+    "ref": "613590",
+    "nome": "TTI AIRSOFT MAGAZINE 50R LONG TYPE ALUMINUM FOR G SERIES SILVER",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36769/produtos/400/df1f540172f884e3a68d135cf0bf7a49.jpg"
+   },
+   "orig": "Magazine 50R Long TYPE Aluminum for G Series Silver"
+  },
+  {
    "sku": "613668",
-   "nome": "Magazine 50 BBs Long TYPE alumínio para série G",
+   "nome": "Magazine 50 BBs Long TYPE alumínio para série G preto",
    "marca": "TTI Airsoft",
    "grupo": "Magazines",
    "cat": "Pistola",
@@ -15292,14 +15490,80 @@
    "img": "img/36766.webp",
    "arsenal": {
     "id": 36766,
-    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-50r--long-type-aluminum-for-g-series-36766.html",
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-50r-long-type-aluminum-for-g-series-black-36766.html",
     "ref": "613668",
-    "nome": "TTI AIRSOFT MAGAZINE 50R LONG TYPE ALUMINUM FOR G SERIES",
+    "nome": "TTI AIRSOFT MAGAZINE 50R LONG TYPE ALUMINUM FOR G SERIES BLACK",
     "marca_arsenal": "TTI AIRSOFT",
     "categoria": "MAGAZINES PARA PISTOLAS",
     "img": "https://www.arsenalsports.com/img/36766/produtos/400/b6838edc088b9960d87e20b53d0df306.jpg"
    },
-   "orig": "Magazine 50R Long TYPE Aluminum for G Series"
+   "orig": "Magazine 50R Long TYPE Aluminum for G Series Black"
+  },
+  {
+   "sku": "613675",
+   "nome": "Magazine 50 BBs Long TYPE alumínio para série G vermelho",
+   "marca": "TTI Airsoft",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": 48.0,
+   "disponivel": true,
+   "img": "img/36768.webp",
+   "arsenal": {
+    "id": 36768,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-50r-long-type-aluminum-for-g-series-red-36768.html",
+    "ref": "613675",
+    "nome": "TTI AIRSOFT MAGAZINE 50R LONG TYPE ALUMINUM FOR G SERIES RED",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36768/produtos/400/bbab2c64dca695c30489d7963b874e83.jpg"
+   },
+   "orig": "Magazine 50R Long TYPE Aluminum for G Series Red"
+  },
+  {
+   "sku": "613644",
+   "nome": "Magazine 50 BBs alumínio Long TYPE para série Hi-Capa prata",
+   "marca": "TTI Airsoft",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": 58.0,
+   "disponivel": true,
+   "img": "img/36773.webp",
+   "arsenal": {
+    "id": 36773,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-50r-aluminum-long-type-for-hicapa-series-silver-36773.html",
+    "ref": "613644",
+    "nome": "TTI AIRSOFT MAGAZINE 50R ALUMINUM LONG TYPE FOR HI-CAPA SERIES SILVER",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36773/produtos/400/967ae5f8b3a785882e9a810c5289638e.jpg"
+   },
+   "orig": "Magazine 50R Aluminum Long TYPE for Hi-Capa Series Silver"
+  },
+  {
+   "sku": "614153",
+   "nome": "Magazine 50 BBs alumínio Long TYPE para série Hi-Capa preto",
+   "marca": "TTI Airsoft",
+   "grupo": "Magazines",
+   "cat": "Pistola",
+   "sub": "Outros",
+   "specs": "",
+   "usd": 58.0,
+   "disponivel": true,
+   "img": "img/36772.webp",
+   "arsenal": {
+    "id": 36772,
+    "url": "https://www.arsenalsports.com/produto/tti-airsoft-magazine-50r-aluminum-long-type-for-hicapa-series-black-36772.html",
+    "ref": "614153",
+    "nome": "TTI AIRSOFT MAGAZINE 50R ALUMINUM LONG TYPE FOR HI-CAPA SERIES BLACK",
+    "marca_arsenal": "TTI AIRSOFT",
+    "categoria": "MAGAZINES PARA PISTOLAS",
+    "img": "https://www.arsenalsports.com/img/36772/produtos/400/8dcee279b65f00b9cdacd31b1028f050.jpg"
+   },
+   "orig": "Magazine 50R Aluminum Long TYPE for Hi-Capa Series Black"
   },
   {
    "sku": "500357",
@@ -23376,28 +23640,6 @@
    "orig": "Magazine 130R Mid-Cap Polimer for Lck Series Plum Orange"
   },
   {
-   "sku": "87841",
-   "nome": "Magazine 130 BBs Mid-Cap Polimer para série Lck preto",
-   "marca": "LCT",
-   "grupo": "Magazines",
-   "cat": "Rifle",
-   "sub": "Mid-cap",
-   "specs": "",
-   "usd": 17.0,
-   "disponivel": true,
-   "img": "img/22934.webp",
-   "arsenal": {
-    "id": 22934,
-    "url": "https://www.arsenalsports.com/produto/lct-magazine-130r-midcap-polimer-for-lck-series-black-22934.html",
-    "ref": "87841",
-    "nome": "LCT MAGAZINE 130R MID-CAP POLIMER FOR LCK SERIES BLACK",
-    "marca_arsenal": "LCT",
-    "categoria": "MAGAZINES PARA RIFLES",
-    "img": "https://www.arsenalsports.com/img/22934/produtos/400/ca2de3d25cd0ee3b5f0e871872c388e4.jpg"
-   },
-   "orig": "Magazine 130R Mid-Cap Polimer for Lck Series Black"
-  },
-  {
    "sku": "402576",
    "nome": "Magazine 130 BBs Mid-Cap Polimer para série Lck preto",
    "marca": "LCT",
@@ -23416,6 +23658,28 @@
     "marca_arsenal": "LCT",
     "categoria": "MAGAZINES PARA RIFLES",
     "img": "https://www.arsenalsports.com/img/16570/produtos/400/2bc1c628efcc5550b09bfb7a4d0d613f.jpg"
+   },
+   "orig": "Magazine 130R Mid-Cap Polimer for Lck Series Black"
+  },
+  {
+   "sku": "87841",
+   "nome": "Magazine 130 BBs Mid-Cap Polimer para série Lck preto",
+   "marca": "LCT",
+   "grupo": "Magazines",
+   "cat": "Rifle",
+   "sub": "Mid-cap",
+   "specs": "",
+   "usd": 17.0,
+   "disponivel": true,
+   "img": "img/22934.webp",
+   "arsenal": {
+    "id": 22934,
+    "url": "https://www.arsenalsports.com/produto/lct-magazine-130r-midcap-polimer-for-lck-series-black-22934.html",
+    "ref": "87841",
+    "nome": "LCT MAGAZINE 130R MID-CAP POLIMER FOR LCK SERIES BLACK",
+    "marca_arsenal": "LCT",
+    "categoria": "MAGAZINES PARA RIFLES",
+    "img": "https://www.arsenalsports.com/img/22934/produtos/400/ca2de3d25cd0ee3b5f0e871872c388e4.jpg"
    },
    "orig": "Magazine 130R Mid-Cap Polimer for Lck Series Black"
   },
@@ -33496,6 +33760,28 @@
    "orig": "Feeding Ramp for TAC41"
   },
   {
+   "sku": "490719",
+   "nome": "Hti Mag Flexible Follower 5PCS",
+   "marca": "Silverback",
+   "grupo": "Magazines",
+   "cat": "Peças de magazine",
+   "sub": "",
+   "specs": "",
+   "usd": 5.0,
+   "disponivel": true,
+   "img": "img/36817.webp",
+   "arsenal": {
+    "id": 36817,
+    "url": "https://www.arsenalsports.com/produto/silverback-hti-mag-flexible-follower-5pcs-36817.html",
+    "ref": "490719",
+    "nome": "SILVERBACK HTI MAG FLEXIBLE FOLLOWER 5PCS",
+    "marca_arsenal": "SILVERBACK",
+    "categoria": "PECAS E ACESSORIOS PARA MAGAZINES",
+    "img": "https://www.arsenalsports.com/img/36817/produtos/400/99c1ffa0de4cea53ccd59879639d169e.jpg"
+   },
+   "orig": "Hti Mag Flexible Follower 5PCS"
+  },
+  {
    "sku": "433594",
    "nome": "Magazine adaptador AR15 5.56 para MDRX",
    "marca": "Silverback",
@@ -39040,28 +39326,6 @@
    "orig": "Bateria LIPO 1500mAh 11.1v 20C Stick TYPE with Tamiya Female Plug"
   },
   {
-   "sku": "539555",
-   "nome": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE com Deans",
-   "marca": "Gama Power",
-   "grupo": "Baterias",
-   "cat": "LiPo",
-   "sub": "11.1V",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/34824.webp",
-   "arsenal": {
-    "id": 34824,
-    "url": "https://www.arsenalsports.com/produto/gama-power-bateria-lipo-1500mah-111v-40c-stick-type-with-deans-34824.html",
-    "ref": "539555",
-    "nome": "GAMA POWER BATERIA LIPO 1500mAh 11.1v 40C STICK TYPE WITH DEANS",
-    "marca_arsenal": "GAMA POWER",
-    "categoria": "Li-Po BATTERIES",
-    "img": "https://www.arsenalsports.com/img/34824/produtos/400/bf87ed988757afe7052f142f931a802d.jpg"
-   },
-   "orig": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE with Deans"
-  },
-  {
    "sku": "539562",
    "nome": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE com Deans",
    "marca": "Gama Power",
@@ -39080,6 +39344,28 @@
     "marca_arsenal": "GAMA POWER",
     "categoria": "Li-Po BATTERIES",
     "img": "https://www.arsenalsports.com/img/34823/produtos/400/eb20b8ada9e96fe8fa8c7b7d2cfb39aa.jpg"
+   },
+   "orig": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE with Deans"
+  },
+  {
+   "sku": "539555",
+   "nome": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE com Deans",
+   "marca": "Gama Power",
+   "grupo": "Baterias",
+   "cat": "LiPo",
+   "sub": "11.1V",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/34824.webp",
+   "arsenal": {
+    "id": 34824,
+    "url": "https://www.arsenalsports.com/produto/gama-power-bateria-lipo-1500mah-111v-40c-stick-type-with-deans-34824.html",
+    "ref": "539555",
+    "nome": "GAMA POWER BATERIA LIPO 1500mAh 11.1v 40C STICK TYPE WITH DEANS",
+    "marca_arsenal": "GAMA POWER",
+    "categoria": "Li-Po BATTERIES",
+    "img": "https://www.arsenalsports.com/img/34824/produtos/400/bf87ed988757afe7052f142f931a802d.jpg"
    },
    "orig": "Bateria LIPO 1500mAh 11.1v 40C Stick TYPE with Deans"
   },
@@ -39898,6 +40184,28 @@
    "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
   },
   {
+   "sku": "389341",
+   "nome": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P",
+   "marca": "Gens Ace",
+   "grupo": "Baterias",
+   "cat": "LiPo",
+   "sub": "11.1V",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/15717.webp",
+   "arsenal": {
+    "id": 15717,
+    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-25c--111v--1200--3s1p-15717.html",
+    "ref": "389341",
+    "nome": "GENS ACE BATERIA LIPO 25C / 11.1V / 1200 / 3S1P",
+    "marca_arsenal": "GENS ACE",
+    "categoria": "Li-Po BATTERIES",
+    "img": "https://www.arsenalsports.com/img/15717/produtos/400/6ae1adbae86ad6bb48aa95bc124b6bc6.jpg"
+   },
+   "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
+  },
+  {
    "sku": "422659",
    "nome": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P",
    "marca": "Gens Ace",
@@ -39938,28 +40246,6 @@
     "marca_arsenal": "GENS ACE",
     "categoria": "Li-Po BATTERIES",
     "img": "https://www.arsenalsports.com/img/15716/produtos/400/5baa240e22aaa014a14c3995fc096822.jpg"
-   },
-   "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
-  },
-  {
-   "sku": "389341",
-   "nome": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P",
-   "marca": "Gens Ace",
-   "grupo": "Baterias",
-   "cat": "LiPo",
-   "sub": "11.1V",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/15717.webp",
-   "arsenal": {
-    "id": 15717,
-    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-25c--111v--1200--3s1p-15717.html",
-    "ref": "389341",
-    "nome": "GENS ACE BATERIA LIPO 25C / 11.1V / 1200 / 3S1P",
-    "marca_arsenal": "GENS ACE",
-    "categoria": "Li-Po BATTERIES",
-    "img": "https://www.arsenalsports.com/img/15717/produtos/400/6ae1adbae86ad6bb48aa95bc124b6bc6.jpg"
    },
    "orig": "Bateria LIPO 25C / 11.1V / 1200 / 3S1P"
   },
@@ -40250,28 +40536,6 @@
    "orig": "Bateria LIPO 35C / 11.1 / 2200 / 3S1P Deans"
   },
   {
-   "sku": "80477",
-   "nome": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans",
-   "marca": "Gens Ace",
-   "grupo": "Baterias",
-   "cat": "LiPo",
-   "sub": "11.1V",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/29494.webp",
-   "arsenal": {
-    "id": 29494,
-    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-45c--111--1000--3s1p-deans-29494.html",
-    "ref": "80477",
-    "nome": "GENS ACE BATERIA LIPO 45C / 11.1 / 1000 / 3S1P DEANS",
-    "marca_arsenal": "GENS ACE",
-    "categoria": "Li-Po BATTERIES",
-    "img": "https://www.arsenalsports.com/img/29494/produtos/400/545e279d2def659ed5299a2fbfc00a61.jpg"
-   },
-   "orig": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans"
-  },
-  {
    "sku": "117227",
    "nome": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans",
    "marca": "Gens Ace",
@@ -40290,6 +40554,28 @@
     "marca_arsenal": "GENS ACE",
     "categoria": "Li-Po BATTERIES",
     "img": "https://www.arsenalsports.com/img/29495/produtos/400/81f7673ed0591fd877f629ea4079d64c.png"
+   },
+   "orig": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans"
+  },
+  {
+   "sku": "80477",
+   "nome": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans",
+   "marca": "Gens Ace",
+   "grupo": "Baterias",
+   "cat": "LiPo",
+   "sub": "11.1V",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/29494.webp",
+   "arsenal": {
+    "id": 29494,
+    "url": "https://www.arsenalsports.com/produto/gens-ace-bateria-lipo-45c--111--1000--3s1p-deans-29494.html",
+    "ref": "80477",
+    "nome": "GENS ACE BATERIA LIPO 45C / 11.1 / 1000 / 3S1P DEANS",
+    "marca_arsenal": "GENS ACE",
+    "categoria": "Li-Po BATTERIES",
+    "img": "https://www.arsenalsports.com/img/29494/produtos/400/545e279d2def659ed5299a2fbfc00a61.jpg"
    },
    "orig": "Bateria LIPO 45C / 11.1 / 1000 / 3S1P Deans"
   },
@@ -52944,28 +53230,6 @@
    "orig": "Gearbox Complete Rear Wire Set for M4 Series"
   },
   {
-   "sku": "485579",
-   "nome": "Gearbox completa QD VER. 2 com ETU e Hi-Torque Motor para M4",
-   "marca": "Cyma",
-   "grupo": "Peças internas",
-   "cat": "Gearbox",
-   "sub": "Gearbox completa",
-   "specs": "",
-   "usd": 88.0,
-   "disponivel": true,
-   "img": "img/29968.webp",
-   "arsenal": {
-    "id": 29968,
-    "url": "https://www.arsenalsports.com/produto/cyma-gearbox-complete-qd-ver-2-with-etu-and-hitorque-motor-for-m4-29968.html",
-    "ref": "485579",
-    "nome": "CYMA GEARBOX COMPLETE QD VER. 2 WITH ETU AND HI-TORQUE MOTOR FOR M4",
-    "marca_arsenal": "CYMA",
-    "categoria": "GEARBOX",
-    "img": "https://www.arsenalsports.com/img/29968/produtos/400/8e16fa1ab8d79320e416b5fce07d9278.jpg"
-   },
-   "orig": "Gearbox Complete QD VER. 2 with ETU and Hi-Torque Motor for M4"
-  },
-  {
    "sku": "485609",
    "nome": "Gearbox completa QD VER. 2 com ETU e Hi-Torque Motor para M4",
    "marca": "Cyma",
@@ -53006,6 +53270,28 @@
     "marca_arsenal": "CYMA",
     "categoria": "GEARBOX",
     "img": "https://www.arsenalsports.com/img/29966/produtos/400/6242bc5272c0c23e4eeaa4450d744a2e.jpg"
+   },
+   "orig": "Gearbox Complete QD VER. 2 with ETU and Hi-Torque Motor for M4"
+  },
+  {
+   "sku": "485579",
+   "nome": "Gearbox completa QD VER. 2 com ETU e Hi-Torque Motor para M4",
+   "marca": "Cyma",
+   "grupo": "Peças internas",
+   "cat": "Gearbox",
+   "sub": "Gearbox completa",
+   "specs": "",
+   "usd": 88.0,
+   "disponivel": true,
+   "img": "img/29968.webp",
+   "arsenal": {
+    "id": 29968,
+    "url": "https://www.arsenalsports.com/produto/cyma-gearbox-complete-qd-ver-2-with-etu-and-hitorque-motor-for-m4-29968.html",
+    "ref": "485579",
+    "nome": "CYMA GEARBOX COMPLETE QD VER. 2 WITH ETU AND HI-TORQUE MOTOR FOR M4",
+    "marca_arsenal": "CYMA",
+    "categoria": "GEARBOX",
+    "img": "https://www.arsenalsports.com/img/29968/produtos/400/8e16fa1ab8d79320e416b5fce07d9278.jpg"
    },
    "orig": "Gearbox Complete QD VER. 2 with ETU and Hi-Torque Motor for M4"
   },
@@ -59830,28 +60116,6 @@
    "orig": "Piston 15 Teeth Metal"
   },
   {
-   "sku": "560511",
-   "nome": "Pistão alumínio com rolamento para M4",
-   "marca": "Cyma",
-   "grupo": "Peças internas",
-   "cat": "Pistão e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 8.0,
-   "disponivel": true,
-   "img": "img/34040.webp",
-   "arsenal": {
-    "id": 34040,
-    "url": "https://www.arsenalsports.com/produto/cyma-piston-aluminum-with-bearing-for-m4-34040.html",
-    "ref": "560511",
-    "nome": "CYMA PISTON ALUMINUM WITH BEARING FOR M4",
-    "marca_arsenal": "CYMA",
-    "categoria": "PISTON HEADS",
-    "img": "https://www.arsenalsports.com/img/34040/produtos/400/1192c8efb0fb06397c107f733cac94d2.png"
-   },
-   "orig": "Piston Aluminum with Bearing for M4"
-  },
-  {
    "sku": "560528",
    "nome": "Pistão alumínio com rolamento para M4",
    "marca": "Cyma",
@@ -59892,6 +60156,28 @@
     "marca_arsenal": "CYMA",
     "categoria": "PISTON HEADS",
     "img": "https://www.arsenalsports.com/img/34039/produtos/400/80651a61e04ced9fe9a7ea3f3d5c2b75.png"
+   },
+   "orig": "Piston Aluminum with Bearing for M4"
+  },
+  {
+   "sku": "560511",
+   "nome": "Pistão alumínio com rolamento para M4",
+   "marca": "Cyma",
+   "grupo": "Peças internas",
+   "cat": "Pistão e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 8.0,
+   "disponivel": true,
+   "img": "img/34040.webp",
+   "arsenal": {
+    "id": 34040,
+    "url": "https://www.arsenalsports.com/produto/cyma-piston-aluminum-with-bearing-for-m4-34040.html",
+    "ref": "560511",
+    "nome": "CYMA PISTON ALUMINUM WITH BEARING FOR M4",
+    "marca_arsenal": "CYMA",
+    "categoria": "PISTON HEADS",
+    "img": "https://www.arsenalsports.com/img/34040/produtos/400/1192c8efb0fb06397c107f733cac94d2.png"
    },
    "orig": "Piston Aluminum with Bearing for M4"
   },
@@ -61062,28 +61348,6 @@
    "orig": "Piston 14 Teeth Blue"
   },
   {
-   "sku": "336772",
-   "nome": "Pistão 14TEETH",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Pistão e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": null,
-   "disponivel": false,
-   "img": "img/12560.webp",
-   "arsenal": {
-    "id": 12560,
-    "url": "https://www.arsenalsports.com/produto/shs-piston-14teeth-12560.html",
-    "ref": "336772",
-    "nome": "SHS PISTON 14TEETH",
-    "marca_arsenal": "SHS",
-    "categoria": "PISTONS",
-    "img": "https://www.arsenalsports.com/img/12560/produtos/400/d5e6bae104579e8f3a69d93b8acd1366.jpg"
-   },
-   "orig": "Piston 14TEETH"
-  },
-  {
    "sku": "370707",
    "nome": "Pistão 14TEETH",
    "marca": "SHS",
@@ -61102,6 +61366,28 @@
     "marca_arsenal": "SHS",
     "categoria": "PISTONS",
     "img": "https://www.arsenalsports.com/img/14832/produtos/400/2ced029ccb3a829705f6689c6a4b6ea7.jpg"
+   },
+   "orig": "Piston 14TEETH"
+  },
+  {
+   "sku": "336772",
+   "nome": "Pistão 14TEETH",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Pistão e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/12560.webp",
+   "arsenal": {
+    "id": 12560,
+    "url": "https://www.arsenalsports.com/produto/shs-piston-14teeth-12560.html",
+    "ref": "336772",
+    "nome": "SHS PISTON 14TEETH",
+    "marca_arsenal": "SHS",
+    "categoria": "PISTONS",
+    "img": "https://www.arsenalsports.com/img/12560/produtos/400/d5e6bae104579e8f3a69d93b8acd1366.jpg"
    },
    "orig": "Piston 14TEETH"
   },
@@ -63922,28 +64208,6 @@
    "orig": "Bore Up Cylinder Set for AUG"
   },
   {
-   "sku": "333627",
-   "nome": "Bore Up Cilindro Set para AUG",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 19.0,
-   "disponivel": true,
-   "img": "img/33466.webp",
-   "arsenal": {
-    "id": 33466,
-    "url": "https://www.arsenalsports.com/produto/shs-bore-up-cylinder-set-for-aug-33466.html",
-    "ref": "333627",
-    "nome": "SHS BORE UP CYLINDER SET FOR AUG",
-    "marca_arsenal": "SHS",
-    "categoria": "CYLINDERS",
-    "img": "https://www.arsenalsports.com/img/33466/produtos/400/ff213e802fed9b359f09645a96f3e0e0.png"
-   },
-   "orig": "Bore Up Cylinder Set for AUG"
-  },
-  {
    "sku": "354226",
    "nome": "Bore Up Cilindro Set para M4",
    "marca": "SHS",
@@ -64032,28 +64296,6 @@
    "orig": "Bore Up Cylinder for MP5K"
   },
   {
-   "sku": "4930",
-   "nome": "Cabeça de cilindro AK série",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 6.0,
-   "disponivel": true,
-   "img": "img/17838.webp",
-   "arsenal": {
-    "id": 17838,
-    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-ak-series-17838.html",
-    "ref": "4930",
-    "nome": "SHS CYLINDER HEAD AK SERIES",
-    "marca_arsenal": "SHS",
-    "categoria": "CYLINDER HEADS",
-    "img": "https://www.arsenalsports.com/img/17838/produtos/400/c0b503f075a5ee87ec042e0292c8793a.jpg"
-   },
-   "orig": "Cylinder Head AK Series"
-  },
-  {
    "sku": "55291",
    "nome": "Cabeça de cilindro AK série",
    "marca": "SHS",
@@ -64072,6 +64314,28 @@
     "marca_arsenal": "SHS",
     "categoria": "CYLINDER HEADS",
     "img": "https://www.arsenalsports.com/img/17835/produtos/400/ca68f583fc17d477a0b46e6e3e230c84.jpg"
+   },
+   "orig": "Cylinder Head AK Series"
+  },
+  {
+   "sku": "4930",
+   "nome": "Cabeça de cilindro AK série",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Cilindro e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 6.0,
+   "disponivel": true,
+   "img": "img/17838.webp",
+   "arsenal": {
+    "id": 17838,
+    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-ak-series-17838.html",
+    "ref": "4930",
+    "nome": "SHS CYLINDER HEAD AK SERIES",
+    "marca_arsenal": "SHS",
+    "categoria": "CYLINDER HEADS",
+    "img": "https://www.arsenalsports.com/img/17838/produtos/400/c0b503f075a5ee87ec042e0292c8793a.jpg"
    },
    "orig": "Cylinder Head AK Series"
   },
@@ -64098,28 +64362,6 @@
    "orig": "Cylinder Head AUG & Sig 550 VER. 3"
   },
   {
-   "sku": "58643",
-   "nome": "Cabeça de cilindro G36",
-   "marca": "SHS",
-   "grupo": "Peças internas",
-   "cat": "Cilindro e cabeça",
-   "sub": "",
-   "specs": "",
-   "usd": 6.0,
-   "disponivel": true,
-   "img": "img/17837.webp",
-   "arsenal": {
-    "id": 17837,
-    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-g36-17837.html",
-    "ref": "58643",
-    "nome": "SHS CYLINDER HEAD G36",
-    "marca_arsenal": "SHS",
-    "categoria": "CYLINDER HEADS",
-    "img": "https://www.arsenalsports.com/img/17837/produtos/400/38a2fe8bade29af478104a82489c5b8e.jpg"
-   },
-   "orig": "Cylinder Head G36"
-  },
-  {
    "sku": "42697",
    "nome": "Cabeça de cilindro G36",
    "marca": "SHS",
@@ -64138,6 +64380,28 @@
     "marca_arsenal": "SHS",
     "categoria": "CYLINDER HEADS",
     "img": "https://www.arsenalsports.com/img/17836/produtos/400/403df94ee3f935bfc997dafddad724d1.jpg"
+   },
+   "orig": "Cylinder Head G36"
+  },
+  {
+   "sku": "58643",
+   "nome": "Cabeça de cilindro G36",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Cilindro e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 6.0,
+   "disponivel": true,
+   "img": "img/17837.webp",
+   "arsenal": {
+    "id": 17837,
+    "url": "https://www.arsenalsports.com/produto/shs-cylinder-head-g36-17837.html",
+    "ref": "58643",
+    "nome": "SHS CYLINDER HEAD G36",
+    "marca_arsenal": "SHS",
+    "categoria": "CYLINDER HEADS",
+    "img": "https://www.arsenalsports.com/img/17837/produtos/400/38a2fe8bade29af478104a82489c5b8e.jpg"
    },
    "orig": "Cylinder Head G36"
   },
@@ -64802,6 +65066,28 @@
    "orig": "Cylinder Head MDRX with Nozzle"
   },
   {
+   "sku": "433372",
+   "nome": "Cilindro aço inox para A1 / A2",
+   "marca": "Silverback",
+   "grupo": "Peças internas",
+   "cat": "Cilindro e cabeça",
+   "sub": "",
+   "specs": "",
+   "usd": 55.0,
+   "disponivel": true,
+   "img": "img/36840.webp",
+   "arsenal": {
+    "id": 36840,
+    "url": "https://www.arsenalsports.com/produto/silverback-cylinder-stainless-steel-for-a1--a2-36840.html",
+    "ref": "433372",
+    "nome": "SILVERBACK CYLINDER STAINLESS STEEL FOR A1 / A2",
+    "marca_arsenal": "SILVERBACK",
+    "categoria": "CYLINDERS",
+    "img": "https://www.arsenalsports.com/img/36840/produtos/400/31ca0b609ca367a326a75213bf983679.jpg"
+   },
+   "orig": "Cylinder Stainless Steel for A1 / A2"
+  },
+  {
    "sku": "354059",
    "nome": "SHS Cilindro AEG 451 - 590mm para L85",
    "marca": "Super Shooter",
@@ -64809,8 +65095,8 @@
    "cat": "Cilindro e cabeça",
    "sub": "",
    "specs": "",
-   "usd": 8.0,
-   "disponivel": true,
+   "usd": null,
+   "disponivel": false,
    "img": "img/17881.webp",
    "arsenal": {
     "id": 17881,
@@ -67398,6 +67684,72 @@
    "orig": "Spring M140 for AEG"
   },
   {
+   "sku": "406550",
+   "nome": "Mola M040 Newton TYPE AEG para MDRX",
+   "marca": "Silverback",
+   "grupo": "Peças internas",
+   "cat": "Molas e guias",
+   "sub": "Molas",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/36836.webp",
+   "arsenal": {
+    "id": 36836,
+    "url": "https://www.arsenalsports.com/produto/silverback-spring-m040-newton-type-aeg-for-mdrx-36836.html",
+    "ref": "406550",
+    "nome": "SILVERBACK SPRING M040 NEWTON TYPE AEG FOR MDRX",
+    "marca_arsenal": "SILVERBACK",
+    "categoria": "SPRINGS",
+    "img": "https://www.arsenalsports.com/img/36836/produtos/400/f6196163cff1907abd41c6afee3028db.jpg"
+   },
+   "orig": "Spring M040 Newton TYPE AEG for MDRX"
+  },
+  {
+   "sku": "406567",
+   "nome": "Mola M060 Newton TYPE AEG para MDRX",
+   "marca": "Silverback",
+   "grupo": "Peças internas",
+   "cat": "Molas e guias",
+   "sub": "Molas",
+   "specs": "",
+   "usd": 11.0,
+   "disponivel": true,
+   "img": "img/36837.webp",
+   "arsenal": {
+    "id": 36837,
+    "url": "https://www.arsenalsports.com/produto/silverback-spring-m060-newton-type-aeg-for-mdrx-36837.html",
+    "ref": "406567",
+    "nome": "SILVERBACK SPRING M060 NEWTON TYPE AEG FOR MDRX",
+    "marca_arsenal": "SILVERBACK",
+    "categoria": "SPRINGS",
+    "img": "https://www.arsenalsports.com/img/36837/produtos/400/973d8eed816c251c188d074c016c4a6e.jpg"
+   },
+   "orig": "Spring M060 Newton TYPE AEG for MDRX"
+  },
+  {
+   "sku": "433587",
+   "nome": "Mola M080 Newton TYPE AEG para MDRX",
+   "marca": "Silverback",
+   "grupo": "Peças internas",
+   "cat": "Molas e guias",
+   "sub": "Molas",
+   "specs": "",
+   "usd": 11.0,
+   "disponivel": true,
+   "img": "img/36838.webp",
+   "arsenal": {
+    "id": 36838,
+    "url": "https://www.arsenalsports.com/produto/silverback-spring-m080-newton-type-aeg-for-mdrx-36838.html",
+    "ref": "433587",
+    "nome": "SILVERBACK SPRING M080 NEWTON TYPE AEG FOR MDRX",
+    "marca_arsenal": "SILVERBACK",
+    "categoria": "SPRINGS",
+    "img": "https://www.arsenalsports.com/img/36838/produtos/400/c655c0c9905502c39603f3d5c4f4938b.jpg"
+   },
+   "orig": "Spring M080 Newton TYPE AEG for MDRX"
+  },
+  {
    "sku": "54188",
    "nome": "Mola M100 Newton TYPE AEG para MDRX",
    "marca": "Silverback",
@@ -69923,9 +70275,31 @@
     "nome": "CLASSIC ARMY HOP-UP CHAMBER FOR M4",
     "marca_arsenal": "CLASSIC ARMY",
     "categoria": "HOP-UP",
-    "img": "https://www.arsenalsports.com/img/20616/produtos/400/5357158927f3ea42acd56c0def7099ac.jpg"
+    "img": "https://www.arsenalsports.com/img/20616/produtos/400/fb020c8e76927231a40f23d1fe3d8416.png"
    },
    "orig": "Hop-Up Chamber for M4"
+  },
+  {
+   "sku": "279048",
+   "nome": "Câmara de hop-up para M4 Blowback Version Color azul",
+   "marca": "Classic Army",
+   "grupo": "Peças internas",
+   "cat": "Hop-up",
+   "sub": "Câmaras",
+   "specs": "",
+   "usd": 24.0,
+   "disponivel": true,
+   "img": "img/36833.webp",
+   "arsenal": {
+    "id": 36833,
+    "url": "https://www.arsenalsports.com/produto/classic-army-hopup-chamber-for-m4-blowback-version-color-blue-36833.html",
+    "ref": "279048",
+    "nome": "CLASSIC ARMY HOP-UP CHAMBER FOR M4 BLOWBACK VERSION COLOR BLUE",
+    "marca_arsenal": "CLASSIC ARMY",
+    "categoria": "HOP-UP",
+    "img": "https://www.arsenalsports.com/img/36833/produtos/400/812790ecdbcaa4067fa0f7dadc4a4af2.png"
+   },
+   "orig": "Hop-Up Chamber for M4 Blowback Version Color Blue"
   },
   {
    "sku": "279000",
@@ -83553,7 +83927,7 @@
    "cat": "Mosfets e fiação",
    "sub": "",
    "specs": "",
-   "usd": 8.0,
+   "usd": 9.0,
    "disponivel": true,
    "img": "img/29163.webp",
    "arsenal": {
@@ -86604,6 +86978,28 @@
    "orig": "Bore-Up Cylinder Set for P90"
   },
   {
+   "sku": "333627",
+   "nome": "Bore Up Cilindro Set para AUG",
+   "marca": "SHS",
+   "grupo": "Peças internas",
+   "cat": "Kits de upgrade",
+   "sub": "",
+   "specs": "",
+   "usd": 19.0,
+   "disponivel": true,
+   "img": "img/33466.webp",
+   "arsenal": {
+    "id": 33466,
+    "url": "https://www.arsenalsports.com/produto/shs-bore-up-cylinder-set-for-aug-33466.html",
+    "ref": "333627",
+    "nome": "SHS BORE UP CYLINDER SET FOR AUG",
+    "marca_arsenal": "SHS",
+    "categoria": "KITS DE UPGRADE",
+    "img": "https://www.arsenalsports.com/img/33466/produtos/400/ff213e802fed9b359f09645a96f3e0e0.png"
+   },
+   "orig": "Bore Up Cylinder Set for AUG"
+  },
+  {
    "sku": "199483",
    "nome": "Cilindro Bore Up Kit para M4",
    "marca": "SHS",
@@ -86670,28 +87066,6 @@
    "orig": "HPA Regulator HPA Max 180PSI with Remote"
   },
   {
-   "sku": "288934",
-   "nome": "HPA Tank 48cl/4500 (749CC) carbono M18X1.5",
-   "marca": "Armadillo",
-   "grupo": "Peças internas",
-   "cat": "HPA",
-   "sub": "",
-   "specs": "",
-   "usd": 158.0,
-   "disponivel": true,
-   "img": "img/28834.webp",
-   "arsenal": {
-    "id": 28834,
-    "url": "https://www.arsenalsports.com/produto/armadillo-hpa-tank-48cl4500-749cc-carbon-m18x15-28834.html",
-    "ref": "288934",
-    "nome": "ARMADILLO HPA TANK 48CL/4500 (749CC) CARBON M18X1.5",
-    "marca_arsenal": "ARMADILLO",
-    "categoria": "HPA PEÇAS E ACESSORIOS",
-    "img": "https://www.arsenalsports.com/img/28834/produtos/400/8f1ed3e03a6141d6f5c76376d0504308.png"
-   },
-   "orig": "HPA Tank 48cl/4500 (749CC) Carbon M18X1.5"
-  },
-  {
    "sku": "56540",
    "nome": "HPA Tank 48cl/4500 (749CC) carbono M18X1.5",
    "marca": "Armadillo",
@@ -86710,6 +87084,28 @@
     "marca_arsenal": "ARMADILLO",
     "categoria": "HPA PEÇAS E ACESSORIOS",
     "img": "https://www.arsenalsports.com/img/35482/produtos/400/8c44c187c25826a1397e1ed2caa9e6cf.jpg"
+   },
+   "orig": "HPA Tank 48cl/4500 (749CC) Carbon M18X1.5"
+  },
+  {
+   "sku": "288934",
+   "nome": "HPA Tank 48cl/4500 (749CC) carbono M18X1.5",
+   "marca": "Armadillo",
+   "grupo": "Peças internas",
+   "cat": "HPA",
+   "sub": "",
+   "specs": "",
+   "usd": 158.0,
+   "disponivel": true,
+   "img": "img/28834.webp",
+   "arsenal": {
+    "id": 28834,
+    "url": "https://www.arsenalsports.com/produto/armadillo-hpa-tank-48cl4500-749cc-carbon-m18x15-28834.html",
+    "ref": "288934",
+    "nome": "ARMADILLO HPA TANK 48CL/4500 (749CC) CARBON M18X1.5",
+    "marca_arsenal": "ARMADILLO",
+    "categoria": "HPA PEÇAS E ACESSORIOS",
+    "img": "https://www.arsenalsports.com/img/28834/produtos/400/8f1ed3e03a6141d6f5c76376d0504308.png"
    },
    "orig": "HPA Tank 48cl/4500 (749CC) Carbon M18X1.5"
   },
@@ -88716,6 +89112,94 @@
    "orig": "Wolverine Solenoid for Inferno / Hydra / Smp"
   },
   {
+   "sku": "388429",
+   "nome": "Silenciador tracer AT1000",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Silenciador com tracer",
+   "sub": "",
+   "specs": "",
+   "usd": 65.0,
+   "disponivel": true,
+   "img": "img/36825.webp",
+   "arsenal": {
+    "id": 36825,
+    "url": "https://www.arsenalsports.com/produto/acetech-silencer-tracer-at1000-36825.html",
+    "ref": "388429",
+    "nome": "ACETECH SILENCER TRACER AT1000",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36825/produtos/400/65d656a3cfe593f27e0be4e6c69f7a5e.png"
+   },
+   "orig": "Silencer Tracer AT1000"
+  },
+  {
+   "sku": "257107",
+   "nome": "Tracer silenciador Quadra",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Silenciador com tracer",
+   "sub": "",
+   "specs": "",
+   "usd": 88.0,
+   "disponivel": true,
+   "img": "img/36821.webp",
+   "arsenal": {
+    "id": 36821,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-silencer-quadra-36821.html",
+    "ref": "257107",
+    "nome": "ACETECH TRACER SILENCER QUADRA",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36821/produtos/400/b5a35f3c0479d0622a59c3570af8975c.png"
+   },
+   "orig": "Tracer Silencer Quadra"
+  },
+  {
+   "sku": "282390",
+   "nome": "Tracer silenciador Quadra S",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Silenciador com tracer",
+   "sub": "",
+   "specs": "",
+   "usd": 98.0,
+   "disponivel": true,
+   "img": "img/36822.webp",
+   "arsenal": {
+    "id": 36822,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-silencer-quadra-s-36822.html",
+    "ref": "282390",
+    "nome": "ACETECH TRACER SILENCER QUADRA S",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36822/produtos/400/99b2e4640019e378e5cf016aa84078e2.png"
+   },
+   "orig": "Tracer Silencer Quadra S"
+  },
+  {
+   "sku": "631433",
+   "nome": "Tracer silenciador Quadra Tan",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Silenciador com tracer",
+   "sub": "",
+   "specs": "",
+   "usd": 88.0,
+   "disponivel": true,
+   "img": "img/36823.webp",
+   "arsenal": {
+    "id": 36823,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-silencer-quadra-tan-36823.html",
+    "ref": "631433",
+    "nome": "ACETECH TRACER SILENCER QUADRA TAN",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36823/produtos/400/72fc4715f7595fbb6f10af6dffd5a80d.png"
+   },
+   "orig": "Tracer Silencer Quadra Tan"
+  },
+  {
    "sku": "559706",
    "nome": "EMG Silenciador tracer Jailbrake GEN.2 Sai para Cgs Rifle",
    "marca": "Cyma",
@@ -89044,6 +89528,28 @@
     "img": "https://www.arsenalsports.com/img/32055/produtos/400/64aaa859dba16209f8a6bd00ccf40234.png"
    },
    "orig": "Tracer Quark C for M870"
+  },
+  {
+   "sku": "13284",
+   "nome": "Tracer Quark K para Ksg Shotgun",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Para shotgun",
+   "sub": "",
+   "specs": "",
+   "usd": 190.0,
+   "disponivel": true,
+   "img": "img/36824.webp",
+   "arsenal": {
+    "id": 36824,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-quark-k-for-ksg-shotgun-36824.html",
+    "ref": "13284",
+    "nome": "ACETECH TRACER QUARK K FOR KSG SHOTGUN",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36824/produtos/400/783a59189d3024536a1af19d9aab7c68.png"
+   },
+   "orig": "Tracer Quark K for Ksg Shotgun"
   },
   {
    "sku": "78498",
@@ -89486,6 +89992,50 @@
    "orig": "Tracer Bifrost R Unit M14 Ccw Black"
   },
   {
+   "sku": "163606",
+   "nome": "Tracer Bifrost unidade Brass",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Unidade tracer",
+   "sub": "",
+   "specs": "",
+   "usd": 90.0,
+   "disponivel": true,
+   "img": "img/36810.webp",
+   "arsenal": {
+    "id": 36810,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-bifrost-unit-brass-36810.html",
+    "ref": "163606",
+    "nome": "ACETECH TRACER BIFROST UNIT BRASS",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36810/produtos/400/1b3cd4794649ae27567fb22bdb0bf6ea.jpg"
+   },
+   "orig": "Tracer Bifrost Unit Brass"
+  },
+  {
+   "sku": "424141",
+   "nome": "Tracer Bifrost unidade Titanium",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Unidade tracer",
+   "sub": "",
+   "specs": "",
+   "usd": null,
+   "disponivel": false,
+   "img": "img/36812.webp",
+   "arsenal": {
+    "id": 36812,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-bifrost-unit-titanium-36812.html",
+    "ref": "424141",
+    "nome": "ACETECH TRACER BIFROST UNIT TITANIUM",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36812/produtos/400/6e8656f8a39731f9a9948aa2f8d31f15.png"
+   },
+   "orig": "Tracer Bifrost Unit Titanium"
+  },
+  {
    "sku": "89722",
    "nome": "Tracer Bifrost unidade preto",
    "marca": "Acetech",
@@ -89594,6 +90144,72 @@
     "img": "https://www.arsenalsports.com/img/32034/produtos/400/b4429faaded77fa96fcedfa4fca3291c.png"
    },
    "orig": "Tracer Blaster Unit Black"
+  },
+  {
+   "sku": "621229",
+   "nome": "Tracer Brighter C unidade Titanium",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Unidade tracer",
+   "sub": "",
+   "specs": "",
+   "usd": 70.0,
+   "disponivel": true,
+   "img": "img/36819.webp",
+   "arsenal": {
+    "id": 36819,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-brighter-c-unit-titanium-36819.html",
+    "ref": "621229",
+    "nome": "ACETECH TRACER BRIGHTER C UNIT TITANIUM",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36819/produtos/400/f514cd87a44552527c6ed09de632a6d7.png"
+   },
+   "orig": "Tracer Brighter C Unit Titanium"
+  },
+  {
+   "sku": "631457",
+   "nome": "Tracer Brighter C unidade dourado",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Unidade tracer",
+   "sub": "",
+   "specs": "",
+   "usd": 55.0,
+   "disponivel": true,
+   "img": "img/36813.webp",
+   "arsenal": {
+    "id": 36813,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-brighter-c-unit-gold-36813.html",
+    "ref": "631457",
+    "nome": "ACETECH TRACER BRIGHTER C UNIT GOLD",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36813/produtos/400/55958133ac0231e97ee4c52c5fd91a2d.png"
+   },
+   "orig": "Tracer Brighter C Unit Gold"
+  },
+  {
+   "sku": "631440",
+   "nome": "Tracer Brighter C unidade prata",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Unidade tracer",
+   "sub": "",
+   "specs": "",
+   "usd": 55.0,
+   "disponivel": true,
+   "img": "img/36818.webp",
+   "arsenal": {
+    "id": 36818,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-brighter-c-unit-silver-36818.html",
+    "ref": "631440",
+    "nome": "ACETECH TRACER BRIGHTER C UNIT SILVER",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36818/produtos/400/72a9cd7c65a1744b787c4c82b943c823.png"
+   },
+   "orig": "Tracer Brighter C Unit Silver"
   },
   {
    "sku": "125086",
@@ -89770,6 +90386,28 @@
     "img": "https://www.arsenalsports.com/img/21694/produtos/400/080c11e722935464f0ad5c39af5554ba.jpg"
    },
    "orig": "Tracer Lighter Premium Concave Black"
+  },
+  {
+   "sku": "621236",
+   "nome": "Tracer Predator Kac QD com AT2000R preto",
+   "marca": "Acetech",
+   "grupo": "Tracers",
+   "cat": "Unidade tracer",
+   "sub": "",
+   "specs": "",
+   "usd": 150.0,
+   "disponivel": true,
+   "img": "img/36820.webp",
+   "arsenal": {
+    "id": 36820,
+    "url": "https://www.arsenalsports.com/produto/acetech-tracer-predator-kac-qd-with-at2000r-black-36820.html",
+    "ref": "621236",
+    "nome": "ACETECH TRACER PREDATOR KAC QD WITH AT2000R BLACK",
+    "marca_arsenal": "ACETECH",
+    "categoria": "TRACER",
+    "img": "https://www.arsenalsports.com/img/36820/produtos/400/ffc8d9ea30bb33b0f3c5eeb904502147.png"
+   },
+   "orig": "Tracer Predator Kac QD with AT2000R Black"
   },
   {
    "sku": "545815",
